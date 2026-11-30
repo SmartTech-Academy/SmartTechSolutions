@@ -76,7 +76,7 @@ const AboutTwo = () => {
                     <div className="feature-content">
                       <h6 className="feature-title">MISSION</h6>
                       <p className="feature-description">
-                        Transforming Industries with Robust, Creative Digital Solutions & Training Future Experts.
+                        To bridge the gap between evolving industry needs and technological possibilities by delivering robust, innovative digital solutions that drive progress, enhance efficiency, and create lasting value.
                       </p>
                     </div>
                   </div>
@@ -88,16 +88,12 @@ const AboutTwo = () => {
                     <div className="feature-content">
                       <h6 className="feature-title">VISION</h6>
                       <p className="feature-description">
-                        Bridging the gap between industry needs and technological prowess, driving progress and fostering future leaders in technology.
+                        To drive technological advancement across industries by championing innovation and shaping the next generation of transformative digital solutions.
                       </p>
                     </div>
                   </div>
 
                 </div>
-
-                <p className="description mt--30">
-                  Together, we bridge the gap between industry needs and technological prowess, driving progress and fostering the next generation of technological solutions.
-                </p>
 
               </div>
             </div>
