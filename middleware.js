@@ -7,7 +7,7 @@ import { NextResponse } from "next/server";
 // this an uppercase path simply 404s once the lowercase page file is the
 // only one on disk.
 export function middleware(request) {
-  const { pathname, search } = request.nextUrl;
+  const { pathname } = request.nextUrl;
 
   if (pathname !== pathname.toLowerCase()) {
     const lowerUrl = request.nextUrl.clone();

@@ -19,17 +19,13 @@ const nextConfig = {
       },
     ],
   },
-  async redirects() {
-    // Service URLs used mixed case (/services/3D-modeling); standardized to
-    // lowercase, these 301s keep any existing links/bookmarks/search results
-    // working instead of 404ing.
-    return [
-      { source: "/services/2D-animations", destination: "/services/2d-animations", permanent: true },
-      { source: "/services/2D-arts", destination: "/services/2d-arts", permanent: true },
-      { source: "/services/3D-animations", destination: "/services/3d-animations", permanent: true },
-      { source: "/services/3D-modeling", destination: "/services/3d-modeling", permanent: true },
-    ];
-  },
+  // No redirects() entries for the lowercased service URLs: Next.js's redirects()
+  // source matching is case-insensitive, so a rule like
+  // { source: "/services/2D-arts", destination: "/services/2d-arts" } ALSO matches
+  // the already-lowercase request "/services/2d-arts" and redirects it to itself,
+  // an infinite loop (this took the live pages down after the 1 Dec deploy).
+  // middleware.js owns this redirect instead, with an explicit case-sensitive
+  // `pathname !== pathname.toLowerCase()` check that can't match a lowercase path.
   async headers() {
     return [
       {
