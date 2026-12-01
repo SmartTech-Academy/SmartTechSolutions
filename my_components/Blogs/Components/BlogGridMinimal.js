@@ -13,8 +13,11 @@ import useRecentPosts from "@/my_components/_Global/useRecentPosts";
  * linked to `/blog-details/<id>`, a route that doesn't exist anywhere in
  * this app (the real one is ROUTE.blog_details = "/blog/post/").
  */
-const BlogGridMinimal = () => {
-  const { posts, loading } = useRecentPosts(3, "NEWS");
+const BlogGridMinimal = ({ initialPosts }) => {
+  const hasInitialPosts = Array.isArray(initialPosts);
+  const { posts: fetchedPosts, loading: fetching } = useRecentPosts(3, "NEWS", null, hasInitialPosts);
+  const posts = hasInitialPosts ? initialPosts : fetchedPosts;
+  const loading = hasInitialPosts ? false : fetching;
 
   if (!loading && posts.length === 0) return null;
 

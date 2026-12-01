@@ -10,7 +10,7 @@ import { Provider } from "react-redux";
 import Store from "@/redux/store";
 import Footer from "@/my_components/Footer/Footer";
 
-const Home = () => {
+const Home = ({ newsPosts, blogPosts }) => {
   return (
     <>
       <PageHead
@@ -25,7 +25,7 @@ const Home = () => {
           <MobileMenu />
           <HeaderContainer headerSticky="rbt-sticky" headerType="" topBarToggle="on" blendWithHero />
           <Cart />
-          <HomePageContents />
+          <HomePageContents newsPosts={newsPosts} blogPosts={blogPosts} />
 
           <Separator />
           <Footer />

@@ -87,7 +87,7 @@ const ServiceIndustriesGrid = ({ eyebrow = "Built for your world", title, descri
               <span className="svc-industries__cell-icon">
                 <i className={iconFor(industry.title)}></i>
               </span>
-              <h4>{industry.title}</h4>
+              <h3>{industry.title}</h3>
               <p>{industry.desc}</p>
             </ScrollRevealSection>
           ))}

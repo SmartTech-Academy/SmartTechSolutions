@@ -13,6 +13,7 @@ import { XIcon, TikTokIcon } from "@/my_components/_Global/SocialIcons";
 // CONFIGS AND ROUTE
 import { ROUTE } from "@/route/app_routes.js";
 import { CONFIG } from "@/app_config.js";
+import { telHref } from "@/helper/Utilities";
 
 
 
@@ -45,12 +46,12 @@ const Footer = ({bg="white"}) => {
                       </div>
 
                       <p className="description mt--20">{"We are transforming industries with innovative digital solutions. As your reliable development partner, "
-                      +"our focus is to build products that delivers enduring value and drive profitability."}</p>
+                      +"our focus is to build products that deliver enduring value and drive profitability."}</p>
 
                       <div className="contact-btn mt--30">
                         <Link prefetch={false} className="rbt-btn hover-icon-reverse btn-border-gradient radius-round" href={ ROUTE.contact }>
                           <div className="icon-reverse-wrapper">
-                            <span className="btn-text">Contact With Us</span>
+                            <span className="btn-text">Contact Us</span>
                             <span className="btn-icon">
                               <i className="feather-arrow-right"></i>
                             </span>
@@ -79,19 +80,19 @@ const Footer = ({bg="white"}) => {
                     { text: "MVP Development", link: ROUTE.mvp_development_service }, { text: "3D Modeling", link: ROUTE.three_D_modeling_service }, 
                     { text: "3D Animations", link: ROUTE.three_dimension_animation_service }, { text: "2D Art", link: ROUTE.two_D_art_service }, 
                     { text: "2D Animations", link: ROUTE.two_dimension_animation_service }, { text: "AI Development", link: ROUTE.ai_development_service }, 
-                    { text: "NFT Marketplace", link: ROUTE.nft_marketplace_service }, { text: "Audit & Consultancy", link: ROUTE.appointment }, 
-                    { text: "Support & Maintenance", link: ROUTE.appointment} ]} />
+                    { text: "NFT Marketplace", link: ROUTE.nft_marketplace_service }, { text: "Audit & Consultancy", link: ROUTE.service },
+                    { text: "Support & Maintenance", link: ROUTE.service} ]} />
 
 
 
 
                   <div className="col-lg-3 col-md-6 col-sm-6 col-12 mt--30">
                     <div className="footer-widget">
-                      <h5 className="ft-title">Get Contact</h5>
+                      <h5 className="ft-title">Contact</h5>
                       <ul className="ft-link">
                         <li>
                           <span>Phone:</span>{" "}
-                          <Link href={"tel:"+CONFIG.PHONE_1}>{ CONFIG.PHONE_1 }</Link>
+                          <Link href={telHref(CONFIG.PHONE_1)}>{ CONFIG.PHONE_1 }</Link>
                         </li>
                         <li>
                           <span>E-mail:</span>{" "}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ROUTE } from "@/route/app_routes.js";
 import { CONFIG } from "@/app_config.js";
+import { telHref } from "@/helper/Utilities";
 import { XIcon, TikTokIcon } from "@/my_components/_Global/SocialIcons";
 
 const Contact = () => {
@@ -17,7 +18,7 @@ const Contact = () => {
             <div className="rbt-contact-card__body">
               <span className="rbt-contact-card__eyebrow">Talk to us</span>
               <h4 className="rbt-contact-card__title">{"Contact Phone Number"}</h4>
-              <p className="rbt-contact-card__line"> <Link href={`tel:${CONFIG.PHONE_1}`}>{CONFIG.PHONE_1}</Link> </p>
+              <p className="rbt-contact-card__line"> <Link href={telHref(CONFIG.PHONE_1)}>{CONFIG.PHONE_1}</Link> </p>
             </div>
           </div>
         </div>

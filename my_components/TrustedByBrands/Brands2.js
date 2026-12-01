@@ -13,7 +13,7 @@ const Brands2 = ({ hide_text = "true", title }) => {
       <div className="mt--40">
         {hide_text === "false" ? (
           <div className="rbt-brand-title-wrap">
-            <h5 className="rbt-brand-title w-600 text-center mb-0">
+            <p className="rbt-brand-title w-600 text-center mb-0">
               {title || (
                 <>
                   clients
@@ -21,7 +21,7 @@ const Brands2 = ({ hide_text = "true", title }) => {
                   {" "}have worked with{" "}<span className="theme-gradient me-2"></span>
                 </>
               )}
-            </h5>
+            </p>
           </div>
         ) : null}
 

@@ -53,7 +53,7 @@ const ContactUs = () => {
                         <div className="col-lg-12">
                             <div className="section-title text-center mb--60" data-sal="slide-up" data-sal-duration="700">
                                 <span className="subtitle bg-secondary-opacity"> Contact Us </span>
-                                <h2 className="title"> Got an Idea for  <br /> your Project? </h2>
+                                <h1 className="title"> Tell us about <br /> your project </h1>
                                 <p className="description has-medium-font-size mt--10">
                                     {"We're keen to understand your needs, and we'd love to discuss how we can collaboratively design and create innovative solutions that bring your vision to life."}
                                 </p>
@@ -134,9 +134,9 @@ const ContactUs = () => {
                         <div className="col-lg-12">
                             <div className="rbt-cta-6 text-center">
                                 <div className="content">
-                                    <h1 className="title"> {"Let's bring your"}
-                                    <br /> vision to life. </h1>
-                                    <p>Pull the Trigger!</p>
+                                    <h2 className="title"> {"Let's bring your"}
+                                    <br /> vision to life. </h2>
+                                    <p>Ready when you are.</p>
                                     <div className="rbt-button-group justify-content-center">
                                         <Link className="rbt-btn btn-gradient" href={ROUTE.appointment}> Hire Us </Link>
                                         <Link className="rbt-btn btn-border" href={ROUTE.project}> Explore our Projects </Link>

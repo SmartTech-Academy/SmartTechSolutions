@@ -6,7 +6,9 @@ import { HONEYPOT_FIELD_NAME } from "@/helper/api";
 const Honeypot = ({ value, onChange }) => {
   return (
     <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", top: "-9999px", height: 0, width: 0, overflow: "hidden" }}>
-      <label htmlFor={HONEYPOT_FIELD_NAME}>Leave this field empty</label>
+      {/* Labeled "Website" (a common real field a bot would expect and fill), not an
+          instruction a bot could read and deliberately skip, which would defeat the trap. */}
+      <label htmlFor={HONEYPOT_FIELD_NAME}>Website</label>
       <input
         id={HONEYPOT_FIELD_NAME}
         name={HONEYPOT_FIELD_NAME}

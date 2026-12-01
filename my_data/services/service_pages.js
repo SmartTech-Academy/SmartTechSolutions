@@ -226,7 +226,7 @@ export const SERVICE_PAGES = {
       tile("/app_images/projects/geoplox/property_search.png", "Geoplox property search"),
       tile("/app_images/projects/xabi/dashboard.png", "Xabi dashboard"),
     ],
-    whyImage: image_url("/app_images/services/why_smarttech_cybersecurity.webp", true),
+    whyImage: image_url("/app_images/services/why_smarttech_team.webp", true),
     whyImageAlt: "A SmartTech product lead reviewing an MVP build in progress",
     faqImage: image_url("/app_images/services/service_art/mvp-development.webp", true),
     faqImageAlt: "Instrument diagram of a build-measure-learn iteration loop, plotted for SmartTech's MVP development practice",
@@ -267,7 +267,8 @@ export const SERVICE_PAGES = {
       { title: "Marketplaces", desc: "Two-sided marketplace MVPs built to prove liquidity before scaling supply." },
     ],
     ctaTitle: "Ready to validate your next big idea?",
-    ctaDesc: "Tell us what you're building, we'll help you ship a real MVP, not a slide deck.",
+    ctaDesc: "Tell us what you're building. We'll help you ship a real MVP, not a slide deck.",
+    // TODO (team): confirm this figure is accurate before the Jan campaign launches.
     ctaStatValue: "100+",
     ctaStatLabel: "MVPs shipped",
     faqKey: "mvp_development_service_faqs",
@@ -594,4 +595,4 @@ export const SERVICE_PAGES = {
   },
 };
 
-export const getServicePage = (slug) => SERVICE_PAGES[slug];
+export const getServicePage = (slug) => (SERVICE_PAGES[slug] ? { slug, ...SERVICE_PAGES[slug] } : undefined);

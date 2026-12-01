@@ -14,11 +14,12 @@ import BackToTop from "@/my_components/BackToTop/BackToTop_1";
 import MVPDevelopmentServices from "@/my_components/_Services/InnerPages/MVPDevelopmentServices";
 
 import Footer from "@/my_components/Footer/Footer";
+import { getRecentPosts } from "@/helper/wpgraphql";
 
 
 
 
-const MVPDevelopment = () => {
+const MVPDevelopment = ({ blogPosts }) => {
 
     return (
 
@@ -26,7 +27,7 @@ const MVPDevelopment = () => {
 
             <PageHead
                 title="MVP Development Services | SmartTech Solutions"
-                description="SmartTech Solutions turns bold ideas into market-ready MVPs, validate your vision, gather user feedback fast, and cut time-to-market without cutting corners."
+                description="SmartTech Solutions builds market-ready MVPs that validate your idea and gather real user feedback fast, without cutting corners."
                 image="/app_images/services/service_images/smarttech_mvp_development.png"
                 path="/services/mvp-development"
             />
@@ -37,8 +38,8 @@ const MVPDevelopment = () => {
                     <HeaderContainer headerSticky="rbt-sticky" headerType="" />
                     <Cart />
 
-                    
-                    <MVPDevelopmentServices />
+
+                    <MVPDevelopmentServices blogPosts={blogPosts} />
 
 
                     <BackToTop />
@@ -55,3 +56,14 @@ const MVPDevelopment = () => {
 };
 
 export default MVPDevelopment;
+
+// Server-rendered so the "Blog Posts" section has real content in the
+// initial HTML instead of relying on the client-side fetch alone.
+export async function getStaticProps() {
+  const blogPosts = await getRecentPosts(4, { excludeCategoryName: "NEWS" }).catch(() => []);
+
+  return {
+    props: { blogPosts },
+    revalidate: 3600,
+  };
+}

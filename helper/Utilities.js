@@ -16,6 +16,24 @@ export function image_url(url, take_from_remote_location = false){
 }
 
 
+// `tel:` links must not contain spaces or they fail to dial on many phones/dialers.
+// CONFIG phone numbers keep their spaces for readability when displayed as text, so
+// every `href={"tel:" + ...}` must go through this instead of using the raw constant.
+export function telHref(phoneNumber) {
+    return `tel:${phoneNumber.replace(/[^+\d]/g, "")}`;
+}
+
+
+// Builds a wa.me deep link with a prefilled message. Returns null when no number is
+// configured yet (see CONFIG.WHATSAPP_NUMBER), callers must not render a WhatsApp
+// link/button at all in that case rather than linking to a broken/guessed number.
+export function whatsappHref(phoneNumber, message = "Hi SmartTech Solutions, I'd like to discuss a project.") {
+    if (!phoneNumber) return null;
+    const digits = phoneNumber.replace(/[^+\d]/g, "").replace(/^\+/, "");
+    return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+}
+
+
 // Partner/brand logos (public/app_images/trusted_by_brands) get painted solid white in dark
 // mode via a CSS filter (see the ".brand-logo" rules in global-effects.css) so they read
 // cleanly against a dark background instead of showing their light-mode ink color. Every logo

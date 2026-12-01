@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 
 import NewsletterData from "../../data/elements/newsletter.json";
@@ -9,17 +9,21 @@ import AltchaWidget from "@/my_components/_Global/AltchaWidget";
 
 const Odometer = dynamic(() => import("react-odometerjs"), {
   ssr: false,
-  loading: () => 0,
 });
 
 const Newsletter = () => {
 
+  const [mounted, setMounted] = useState(false);
   const [email, setEmail] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [submitState, setSubmitState] = useState({ status: null, message: "" });
   const [altchaPayload, setAltchaPayload] = useState(null);
   const [captchaKey, setCaptchaKey] = useState(0);
   const formRenderedAt = useRef(getFormRenderedAt());
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -74,7 +78,7 @@ const Newsletter = () => {
               <div className="inner text-center" key="1">
                 <div className="section-title text-center">
                   <span className="subtitle bg-white-opacity"> GET LATEST SMARTTECH SOLUTIONS UPDATE </span>
-                  <h2 className="title color-white"> Subscribe Our Newsletter </h2>
+                  <h2 className="title color-white"> Subscribe to Our Newsletter </h2>
                   <p className="description color-white mt--20">
                     {"Be the first to get our latest articles, exclusive updates, and insider tips. Subscribe to our content and stay ahead with everything we share, directly to your inbox."}
                   </p>
@@ -120,7 +124,7 @@ const Newsletter = () => {
 
                 <FormAlert status={submitState.status} message={submitState.message} />
 
-                <span className="note-text color-white mt--20"> No ads, No trails, No commitments </span>
+                <span className="note-text color-white mt--20"> No ads. No spam. Unsubscribe anytime. </span>
 
                 <div className="row row--15 mt--50">
 
@@ -130,7 +134,7 @@ const Newsletter = () => {
                         <div className="content">
                           <h3 className="counter color-white">
                             <span className="odometer">
-                              <Odometer value={350} />
+                              {mounted ? <Odometer value={350} /> : 350}
                             </span>
                           </h3>
                           <h5 className="title color-white">{"Designers and Developers"}</h5>
@@ -148,7 +152,7 @@ const Newsletter = () => {
                         <div className="content">
                           <h3 className="counter color-white">
                             <span className="odometer">
-                              <Odometer value={410} />
+                              {mounted ? <Odometer value={410} /> : 410}
                             </span>
                           </h3>
                           <h5 className="title color-white">{"Satisfied Clients"}</h5>

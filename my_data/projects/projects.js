@@ -29,6 +29,10 @@ export const projects = [
       { value: "3", label: "Platforms" },
       { value: "4", label: "IPO Stages" },
     ],
+    // TODO (team): supply real outcome numbers (e.g. tokens issued, funds raised,
+    // active investors) for the case-study "Results" line. Left null, not invented,
+    // until confirmed; ProjectsCards.js only renders a Results line when this is set.
+    results: null,
   },
   {
     id: 12,
@@ -45,6 +49,9 @@ export const projects = [
     href: ROUTE.smarttech_academy_project,
     cta: "View Case Study",
     stack: ["NextJS", "Laravel", "MySQL", "Redis", "Docker", "Nginx", "REST API", "Queue Workers"],
+    // TODO (team): supply real outcome numbers (e.g. registered students, courses
+    // live, certificates issued) for the case-study "Results" line.
+    results: null,
   },
   {
     id: 2,
@@ -61,22 +68,28 @@ export const projects = [
     href: ROUTE.jpgc_project,
     cta: "View Case Study",
     stack: ["Rust", "Solidity", "NestJS", "WarmHole"],
+    // TODO (team): supply real outcome numbers (e.g. tokens in circulation, exchange
+    // listings, holders) for the case-study "Results" line.
+    results: null,
   },
   {
     id: 3,
     number: "04",
-    label: "Haulage · Logitech",
+    label: "Haulage · Logistics",
     name: "Lodapoint App",
     tagline: "Connecting Cargo, Empowering Journeys.",
     description:
       "Lodapoint is a digital logistics and ride-hailing platform that connects cargo owners and passengers with a network of verified drivers to seamlessly book, track, and manage on-demand rides and heavy-duty freight shipments.",
-    industry: "Logitech",
+    industry: "Logistics",
     platform: "Mobile Application",
     team: "6 Developers & Designers · 5 QA Engineers",
     cover: image_url("/app_images/projects/lodapoint/lodapoint_display_image.png", true),
     href: ROUTE.lodapoint_project,
     cta: "View Case Study",
     stack: ["React Native", "React", "NestJS", "React Native Maps", "React Navigation", "Styled Components", "WebSocket", "Android Native", "iOS Native", "Push Notifications"],
+    // TODO (team): supply real outcome numbers (e.g. completed trips, registered
+    // drivers, cargo shipments) for the case-study "Results" line.
+    results: null,
   },
   // {
   //   id: 4,

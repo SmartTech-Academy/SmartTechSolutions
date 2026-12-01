@@ -9,14 +9,14 @@ const DarkSwitch = ({ isLight, switchTheme }) => {
       <ul onClick={switchTheme}>
         {isLight ? (
           <li>
-            <button data-theme="light" className="setColor light">
-              <Image src={dark} alt="Sun images" />
+            <button data-theme="light" className="setColor light" aria-label="Switch to dark mode">
+              <Image src={dark} alt="" aria-hidden="true" />
             </button>
           </li>
         ) : (
           <li>
-            <button data-theme="dark" className="setColor dark">
-              <Image src={light} alt="Vector Images" />
+            <button data-theme="dark" className="setColor dark" aria-label="Switch to light mode">
+              <Image src={light} alt="" aria-hidden="true" />
             </button>
           </li>
         )}

@@ -5,6 +5,7 @@ import sal from "sal.js";
 
 import Newsletter from "../../my_components/Newsletters/Newsletter";
 import { CONFIG } from "@/app_config.js";
+import { telHref } from "@/helper/Utilities";
 import { image_url } from "../../helper/Utilities";
 
 import bgImage from "../../public/images/bg/bg-image-10.jpg";
@@ -180,7 +181,7 @@ const TermsOfService = () => {
                   If you have questions about these terms, a project agreement, refund request, or
                   service concern, contact us at{" "}
                   <Link href={`mailto:${CONFIG.EMAIL_1}`}>{CONFIG.EMAIL_1}</Link> or{" "}
-                  <Link href={`tel:${CONFIG.PHONE_1}`}>{CONFIG.PHONE_1}</Link>.
+                  <Link href={telHref(CONFIG.PHONE_1)}>{CONFIG.PHONE_1}</Link>.
                 </p>
               </section>
 

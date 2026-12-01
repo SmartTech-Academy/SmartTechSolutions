@@ -49,6 +49,14 @@ const ProjectsCards = ({ invoked = "homepage" }) => {
                 {project.description}
               </p>
 
+              {project.results && project.results.length > 0 ? (
+                <ul className="rbt-meta rbt-project-card__results mb--10">
+                  {project.results.map((result) => (
+                    <li key={result.label}><strong>{result.value}</strong> {result.label}</li>
+                  ))}
+                </ul>
+              ) : null}
+
               {invoked === "projects page" ? (
                 <div className="rbt-card-bottom">
                   <div className="rbt-price"></div>

@@ -17,6 +17,7 @@ export const SOLUTIONS = [
     isPartner: false,
     heroImage: "/app_images/solutions/netsuite.webp",
     eyebrow: "Oracle NetSuite Implementation Specialists",
+    metaDescription: "Oracle NetSuite ERP implementation for growing businesses. SmartTech Solutions delivers financials, inventory, and CRM in one system.",
     heroTitle: "Run finance, inventory, and operations on one cloud ERP",
     heroDesc:
       "SmartTech Solutions implements Oracle NetSuite, the cloud ERP built for growing businesses that have outgrown spreadsheets and disconnected tools.",
@@ -59,6 +60,7 @@ export const SOLUTIONS = [
     isPartner: false,
     heroImage: "/app_images/solutions/sap.webp",
     eyebrow: "SAP Business One Implementation Specialists",
+    metaDescription: "SAP Business One ERP for small and midsize businesses, implemented by SmartTech Solutions across financials, sales, and inventory.",
     heroTitle: "Enterprise-grade ERP, sized for small and midsize business",
     heroDesc:
       "SmartTech Solutions implements SAP Business One, SAP's ERP built specifically for small and midsize businesses that need enterprise discipline without enterprise complexity.",
@@ -101,6 +103,7 @@ export const SOLUTIONS = [
     isPartner: true,
     heroImage: "/app_images/solutions/zoho.webp",
     eyebrow: "Certified Zoho Implementation Partner",
+    metaDescription: "Certified Zoho CRM implementation partner. SmartTech Solutions builds custom pipelines, automation, and Zoho One rollouts teams use.",
     heroTitle: "A CRM your sales team will actually use",
     heroDesc:
       "SmartTech Solutions implements and customizes Zoho CRM, and the wider Zoho One suite, turning an out-of-the-box tool into a system shaped around how your team actually sells.",
@@ -140,12 +143,22 @@ export const SOLUTIONS = [
     fullName: "Odoo ERP",
     icon: "feather-grid",
     accent: "113,75,229",
-    isPartner: true,
+    isPartner: false,
+    // SmartTech Solutions is not itself a listed Odoo partner. Odoo projects are delivered
+    // jointly with our associate company Tekgenio, an official Odoo Silver Partner. Never
+    // let copy claim SmartTech Solutions holds certified Odoo partner status, and never say
+    // "Gold" (Tekgenio's tier is Silver).
+    deliveryPartner: {
+      name: "Tekgenio",
+      tier: "Silver",
+      url: "https://www.odoo.com/partners/tekgenio-11262147",
+    },
     heroImage: "/app_images/solutions/odoo.webp",
-    eyebrow: "Certified Odoo Implementation Partner",
-    heroTitle: "One modular ERP that grows one app at a time",
+    eyebrow: "Odoo ERP Implementation in Nigeria",
+    metaDescription: "Odoo ERP for Nigerian businesses, delivered by SmartTech Solutions with Tekgenio, an Odoo Silver Partner. Free consultation in Lagos.",
+    heroTitle: "Odoo ERP implementation in Nigeria, delivered with Tekgenio, an Odoo Silver Partner",
     heroDesc:
-      "SmartTech Solutions implements and customizes Odoo, the open-source, modular ERP that lets you start with what you need today and add modules as your business grows.",
+      "SmartTech Solutions implements and customizes Odoo, the open-source, modular ERP that lets you start with what you need today and add modules as your business grows, delivered together with our associate company Tekgenio, an official Odoo Silver Partner.",
     about:
       "Odoo is an open-source suite of business applications covering CRM, accounting, inventory, manufacturing, HR, and ecommerce, all natively integrated, so businesses can adopt exactly the modules they need without paying for what they don't.",
     stats: [
@@ -159,7 +172,7 @@ export const SOLUTIONS = [
       { title: "Data migration", desc: "Structured migration from spreadsheets or a legacy system into Odoo's data model." },
       { title: "Third-party integrations", desc: "Connect Odoo to your ecommerce platform, payment gateway, or existing tools." },
       { title: "Workflow automation", desc: "Automated approvals, notifications, and business rules across modules." },
-      { title: "Ongoing customization", desc: "Odoo evolves with your business, we keep building as new needs surface." },
+      { title: "Ongoing customization", desc: "Odoo evolves with your business. We keep building as new needs surface." },
     ],
     whyPoints: [
       "Implementation experience across Odoo's sales, inventory, accounting, and manufacturing apps",
@@ -169,10 +182,13 @@ export const SOLUTIONS = [
       "Ongoing development as your processes and headcount grow",
     ],
     faqs: [
+      { q: "Are you an Odoo partner?", a: "We deliver Odoo through our associate company Tekgenio, an official Odoo Silver Partner. Tekgenio brings the certified Odoo expertise and licensing, SmartTech Solutions brings the Lagos team, custom development, and day-to-day support. You work with one project team and sign one contract." },
       { q: "Do we have to implement all of Odoo's modules at once?", a: "No, Odoo's modular design means you can start with just accounting and inventory, for example, and add CRM, manufacturing, or HR modules later without disrupting what's already running." },
       { q: "Can you build custom modules if Odoo doesn't cover our exact process?", a: "Yes, we build custom Odoo modules in Python when the standard apps don't fully match your workflow." },
       { q: "Is Odoo a good fit for a manufacturing business?", a: "Yes, Odoo's Manufacturing app handles bill-of-materials, work orders, and production planning, and we've implemented it for production-focused businesses." },
       { q: "Can you migrate us off our current accounting software into Odoo?", a: "Yes, structured, validated data migration from your existing system is a standard part of every Odoo implementation we run." },
+      { q: "How much does an Odoo implementation cost?", a: "Odoo projects with SmartTech Solutions and Tekgenio start from USD 4,000, scoped precisely once we understand which modules you need and how much data migration is involved." },
+      { q: "How long does an Odoo implementation take?", a: "A focused rollout covering one or two modules typically runs 6 to 10 weeks, a multi-module implementation with data migration can take longer, we scope this precisely during discovery." },
     ],
   },
   {
@@ -185,15 +201,16 @@ export const SOLUTIONS = [
     isPartner: false,
     heroImage: "/app_images/solutions/dynamics365.webp",
     eyebrow: "Microsoft Dynamics 365 Implementation Specialists",
+    metaDescription: "Microsoft Dynamics 365 Business Central ERP, implemented by SmartTech Solutions with native Excel, Outlook, and Power BI integration.",
     heroTitle: "ERP that lives inside the Microsoft tools your team already uses",
     heroDesc:
       "SmartTech Solutions implements Microsoft Dynamics 365 Business Central, cloud ERP for small and midsize businesses, deeply integrated with Excel, Outlook, and the Power Platform.",
     about:
-      "Dynamics 365 Business Central is Microsoft's cloud ERP for small and midsize businesses, covering finance, sales, service, and operations, with native integration into Excel, Outlook, Teams, and Power BI that most ERPs can't match.",
+      "Dynamics 365 Business Central is Microsoft's cloud ERP for small and midsize businesses, covering finance, sales, service, and operations, with native integration into Excel, Outlook, Teams, and Power BI.",
     stats: [
-      { value: "Native", label: "Excel, Outlook & Teams integration" },
-      { value: "Power Platform", label: "Ready, Power BI, Power Automate" },
-      { value: "Cloud or hybrid", label: "Deployment options" },
+      { value: "Native", label: "Excel, Outlook & Teams Integration" },
+      { value: "Power Platform Ready", label: "Power BI & Power Automate" },
+      { value: "Cloud or Hybrid", label: "Deployment Options" },
     ],
     capabilities: [
       { title: "Financial management", desc: "General ledger, budgeting, and financial reporting connected directly to Excel." },
@@ -215,6 +232,8 @@ export const SOLUTIONS = [
       { q: "Does Business Central really integrate with Excel and Outlook?", a: "Yes, natively. You can edit data directly in Excel and sync it back, and Outlook integration surfaces customer and sales data right inside your inbox." },
       { q: "Can you connect Business Central to Power BI for reporting?", a: "Yes, we build Power BI dashboards directly on your Business Central data, alongside Power Automate workflows where useful." },
       { q: "Do you build custom extensions if we need something Business Central doesn't do out of the box?", a: "Yes, we build custom AL-language extensions for functionality that falls outside standard configuration." },
+      { q: "How much does a Dynamics 365 Business Central implementation cost?", a: "ERP projects with SmartTech Solutions start from USD 4,000, scoped precisely once we understand which modules and integrations you need." },
+      { q: "How long does a Dynamics 365 Business Central implementation take?", a: "A focused financials and sales rollout typically runs 6 to 10 weeks, a multi-module implementation with data migration can take longer, we scope this precisely during discovery." },
     ],
   },
 ];

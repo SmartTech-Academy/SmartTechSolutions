@@ -9,21 +9,25 @@ import { ROUTE } from "@/route/app_routes.js";
 // per card is what made this grid read as a blog listing rather than a
 // services overview, so the grid gets its own tight one-liner instead.
 const TAGLINE_BY_ID = {
-  1: "Fast, scalable web platforms engineered to outperform the competition.",
-  2: "Native-grade mobile apps built for engagement, retention, and growth.",
-  3: "Secure, transparent decentralized systems, from tokens to full marketplaces.",
-  4: "Immersive 2D, 3D, and play-to-own games built in Unity and Unreal Engine.",
+  1: "Odoo, Dynamics 365, NetSuite, SAP, and Zoho, implemented and supported end to end.",
+  2: "Validate your idea fast with a market-ready MVP, not a slide deck.",
+  3: "Fast, scalable web platforms engineered to outperform the competition.",
+  4: "Native-grade mobile apps built for engagement, retention, and growth.",
   5: "Custom AI systems that automate workflows and sharpen every decision.",
-  6: "Custom marketplaces and ecosystems built for real digital ownership.",
+  6: "Secure, transparent decentralized systems, from tokens to full marketplaces.",
+  7: "Immersive 2D, 3D, and play-to-own games built in Unity and Unreal Engine.",
+  8: "Custom marketplaces and ecosystems built for real digital ownership.",
 };
 
 const ICON_BY_ID = {
-  1: "feather-code",
-  2: "feather-smartphone",
-  3: "feather-box",
-  4: "feather-play-circle",
+  1: "feather-grid",
+  2: "feather-zap",
+  3: "feather-code",
+  4: "feather-smartphone",
   5: "feather-cpu",
-  6: "feather-image",
+  6: "feather-box",
+  7: "feather-play-circle",
+  8: "feather-image",
 };
 
 const HomepageServices = ({ services }) => {

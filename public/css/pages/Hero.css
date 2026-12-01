@@ -133,6 +133,20 @@
   animation-delay: var(--wonder-delay, 0s);
 }
 
+/* This file loads after global-effects.css, so its own unconditional
+   .rbt-hero-wonder rule above (same specificity) wins the cascade and
+   silently defeats global-effects.css's prefers-reduced-motion override,
+   leaving reduced-motion visitors with an invisible hero title/badge/
+   buttons/stats (no animationend ever fires to clear the inline opacity
+   via Banner.js's clearAnimation, since there's no animation to end).
+   Re-asserted here, after this file's own rule, to close that gap. */
+@media (prefers-reduced-motion: reduce) {
+  .rbt-hero-wonder {
+    opacity: 1;
+    animation: none;
+  }
+}
+
 .rbt-hero-badge {
   display: inline-flex;
   align-items: center;

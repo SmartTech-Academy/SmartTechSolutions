@@ -9,6 +9,8 @@ import Brands2 from "@/my_components/TrustedByBrands/Brands2";
 import ServiceFaq from "./sections/ServiceFaq";
 import CysecFaqVisual from "./sections/CysecFaqVisual";
 import FaqData from "@/my_data/services/faq.json";
+import EnquiryForm from "@/my_components/_Global/EnquiryForm";
+import FaqSchema from "@/my_components/_Global/FaqSchema";
 
 // Problem-first framing before the capability catalog, the risk a
 // business is actually carrying is what makes the 12 pillars below land as
@@ -54,6 +56,7 @@ const STATS = [
 const CybersecurityServices = () => {
   return (
     <main className="rbt-main-wrapper cysec-page">
+      <FaqSchema faqs={FaqData.cybersecurity_faqs} />
       {/* ══════════════ HERO ══════════════ */}
       <section className="cysec-hero">
         <LazyImage
@@ -235,6 +238,13 @@ const CybersecurityServices = () => {
         </div>
       </div>
 
+      {/* ══════════════ QUICK ENQUIRY ══════════════ */}
+      <div className="rbt-section-gap">
+        <div className="container">
+          <EnquiryForm source="service-cybersecurity" />
+        </div>
+      </div>
+
       {/* ══════════════ FAQ ══════════════ */}
       <div className="rbt-testimonial-area bg-color-white rbt-section-gap overflow-hidden" id="testimonial">
         <div className="container">
@@ -255,7 +265,7 @@ const CybersecurityServices = () => {
             <div className="rbt-button-group justify-content-center">
               <Link className="rbt-btn btn-gradient hover-icon-reverse" href={ROUTE.appointment}>
                 <span className="icon-reverse-wrapper">
-                  <span className="btn-text">Get Started Now!</span>
+                  <span className="btn-text">Book a Free Consultation</span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                 </span>

@@ -19,7 +19,6 @@ const PageHead = ({
   const canonicalPath = path ?? router.asPath.split("?")[0].split("#")[0];
   const canonicalUrl = `${CONFIG.SITE_URL}${canonicalPath === "/" ? "" : canonicalPath}`;
   const absoluteImage = image.startsWith("http") ? image : `${CONFIG.SITE_URL}${image}`;
-  const isHome = canonicalPath === "/";
   const toJsonLd = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
 
   const organizationSchema = {
@@ -94,8 +93,9 @@ const PageHead = ({
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={absoluteImage} />
 
-      {/* Structured Data */}
-      {!noIndex && isHome ? (
+      {/* Structured Data, Organization goes on every indexable page (not just home) so
+          search engines and AI answer engines can resolve the publisher from any URL */}
+      {!noIndex ? (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: toJsonLd(organizationSchema) }}

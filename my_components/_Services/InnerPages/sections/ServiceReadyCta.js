@@ -23,7 +23,7 @@ const ServiceReadyCta = ({ eyebrow = "Let's build", title, description, accent, 
             <div className="rbt-button-group">
               <Link className="rbt-btn btn-gradient hover-icon-reverse" href={ROUTE.appointment}>
                 <span className="icon-reverse-wrapper">
-                  <span className="btn-text">Get Started Now!</span>
+                  <span className="btn-text">Book a Free Consultation</span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                 </span>

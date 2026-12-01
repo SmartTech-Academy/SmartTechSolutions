@@ -35,7 +35,7 @@ const Nav = () => {
         <li className="with-megamenu has-menu-child-item rbt-has-real-dropdown position-static">
           <Link
             prefetch={false}
-            href="#"
+            href={ROUTE.industries}
             className={`${isActive(ROUTE.industries) ? "active d-block" : ""}${openMenu === "industries" ? " open" : ""}`}
             onClick={(event) => {
               event.preventDefault();
@@ -91,7 +91,7 @@ const Nav = () => {
         <li className="has-dropdown has-menu-child-item rbt-has-real-dropdown">
           <Link
             prefetch={false}
-            href="#"
+            href={ROUTE.solutions}
             className={`${isActive(ROUTE.solutions) ? "active d-block" : ""}${openMenu === "solutions" ? " open" : ""}`}
             onClick={(event) => {
               event.preventDefault();

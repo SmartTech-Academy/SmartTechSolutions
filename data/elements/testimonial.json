@@ -377,55 +377,55 @@
       ],
       "right": [
         {
-          "client": "/images/testimonial/client-01.png",
+          "client": "/images/testimonial/client-10.png",
           "title": "Funmilayo Adeleke",
           "position": "Operations Manager",
           "desc": "Support tickets dropped by half after the redesign SmartTech Solutions shipped. Writers actually enjoy using the tool now."
         },
         {
-          "client": "/images/testimonial/client-02.png",
+          "client": "/images/testimonial/client-11.png",
           "title": "Kelechi Nwosu",
           "position": "Co-Founder",
           "desc": "We scaled to five new cities in a single quarter without adding a single backend engineer. The architecture just held."
         },
         {
-          "client": "/images/testimonial/client-03.png",
+          "client": "/images/testimonial/client-12.png",
           "title": "Segun Owolabi",
           "position": "Field Operations Director",
           "desc": "Our verification backlog went from three weeks to same-day. Field agents finally have a tool that keeps up with them."
         },
         {
-          "client": "/images/testimonial/client-04.png",
+          "client": null,
           "title": "Patience Umeh",
           "position": "Finance Controller",
           "desc": "Month-end close used to take a week of manual reconciliation. Now our books close in a single afternoon."
         },
         {
-          "client": "/images/testimonial/client-05.png",
+          "client": null,
           "title": "Olumide Bankole",
           "position": "Head of Product",
           "desc": "The wallet experience SmartTech Solutions built feels as smooth as any consumer fintech app. Our users noticed immediately."
         },
         {
-          "client": "/images/testimonial/client-06.png",
+          "client": null,
           "title": "Amina Lawal",
           "position": "Marketing Director",
           "desc": "Our listing pages now convert visitors into leads at almost triple the rate of our old site. The redesign paid for itself in weeks."
         },
         {
-          "client": "/images/testimonial/client-07.png",
+          "client": null,
           "title": "Daniel Uzo",
           "position": "Head of Engineering",
           "desc": "They rebuilt our entire infrastructure without a single hour of downtime for our customers. Textbook execution from start to finish."
         },
         {
-          "client": "/images/testimonial/client-08.png",
+          "client": null,
           "title": "Rita Effiong",
           "position": "Head of Customer Success",
           "desc": "Onboarding time for new customers dropped from two weeks to two days. Our churn numbers have never looked better."
         },
         {
-          "client": "/images/testimonial/client-09.png",
+          "client": null,
           "title": "Godwin Etim",
           "position": "CTO",
           "desc": "SmartTech Solutions is the rare partner that writes code like it's their own product. Every handoff has been flawless."

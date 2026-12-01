@@ -11,24 +11,24 @@ import MobileMenu from "@/my_components/Header/MobileMenu";
 import Cart from "@/my_components/Header/Offcanvas/Cart";
 import BackToTop from "@/my_components/BackToTop/BackToTop_1";
 
-import Two_Dimension_Animations_Services from "@/my_components/_Services/InnerPages/Two_Dimension_Animations_Services";
+import Three_Dimension_Animations_Services from "@/my_components/_Services/InnerPages/Three_Dimension_Animations_Services";
 
 import Footer from "@/my_components/Footer/Footer";
 
 
 
 
-const Two_Dimension_Animations = () => {
+const Three_Dimension_Animations = () => {
 
     return (
 
         <>
 
             <PageHead
-                title="2D Animation Services | SmartTech Solutions"
-                description="SmartTech Solutions creates captivating 2D animations and visual effects that help startups and brands stand out, leave a lasting impression, and outshine competitors."
-                image="/app_images/services/service_images/smarttech_2d_animations.png"
-                path="/services/2D-animations"
+                title="3D Animation Services | SmartTech Solutions"
+                description="SmartTech Solutions produces cinematic 3D animation, game trailers, product renders, architectural walkthroughs, and medical explainers with striking, immersive visuals."
+                image="/app_images/services/service_images/smarttech_3d_animation.png"
+                path="/services/3d-animations"
             />
 
             <Provider store={Store}>
@@ -38,7 +38,7 @@ const Two_Dimension_Animations = () => {
                     <Cart />
 
                     
-                    <Two_Dimension_Animations_Services />
+                    <Three_Dimension_Animations_Services />
 
 
                     <BackToTop />
@@ -54,4 +54,4 @@ const Two_Dimension_Animations = () => {
 
 };
 
-export default Two_Dimension_Animations;
+export default Three_Dimension_Animations;

@@ -6,6 +6,8 @@ import ProjectCounters from "@/my_components/Counters/ProjectCounters";
 import BlogWidget from "@/my_components/Blogs/Widgets/BlogWidget";
 import Newsletter from "@/my_components/Newsletters/Newsletter";
 import ScrollRevealSection from "@/my_components/_Global/ScrollRevealSection";
+import FaqSchema from "@/my_components/_Global/FaqSchema";
+import EnquiryForm from "@/my_components/_Global/EnquiryForm";
 
 import ServiceHero from "./sections/ServiceHero";
 import ServiceOutcomes from "./sections/ServiceOutcomes";
@@ -32,7 +34,7 @@ import { image_url } from "@/helper/Utilities";
  * (my_data/services/service_pages.js), instead of 10 hand-duplicated page
  * files each drifting slowly out of sync with each other.
  */
-const ServicePageTemplate = ({ service }) => {
+const ServicePageTemplate = ({ service, blogPosts }) => {
   const outcomeItems = (service.outcomeProjectIds || [])
     .map((id) => {
       const project = projects.find((p) => p.id === id);
@@ -47,6 +49,7 @@ const ServicePageTemplate = ({ service }) => {
 
   return (
     <main className="rbt-main-wrapper svc-page" style={{ "--accent": service.accent }}>
+      <FaqSchema faqs={FaqData[service.faqKey]} />
       {/* ══════════════ HERO ══════════════ */}
       <div className="rbt-banner-area rbt-banner-8 variation-02 breadcrumb-image-container breadcrumb-style-max-width">
         <div className="container">
@@ -192,6 +195,13 @@ const ServicePageTemplate = ({ service }) => {
         </div>
       </div>
 
+      {/* ══════════════ QUICK ENQUIRY ══════════════ */}
+      <div className="rbt-section-gap">
+        <div className="container">
+          <EnquiryForm source={`service-${service.slug}`} />
+        </div>
+      </div>
+
       {/* ══════════════ TESTIMONIALS ══════════════ */}
       <div className="rbt-testimonial-area bg-color-white rbt-section-gapBottom overflow-hidden">
         <div className="wrapper">
@@ -200,8 +210,7 @@ const ServicePageTemplate = ({ service }) => {
               <div className="col-lg-12">
                 <div className="section-title text-center mb--10">
                   <h2 className="title">
-                    Our clients simply love what we do <br />
-                    <span className="theme-gradient">No joking - here&apos;s the proof!</span>
+                    <span className="theme-gradient">What our clients say</span>
                   </h2>
                 </div>
               </div>
@@ -269,7 +278,7 @@ const ServicePageTemplate = ({ service }) => {
             </div>
           </div>
 
-          <BlogWidget extra_class=" sal-animate" />
+          <BlogWidget extra_class=" sal-animate" initialPosts={blogPosts} />
         </div>
       </div>
 

@@ -1,287 +1,292 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://smarttechacademy.org/</loc>
+    <loc>https://www.smarttech.ng/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/about</loc>
+    <loc>https://www.smarttech.ng/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/our-process</loc>
+    <loc>https://www.smarttech.ng/our-process</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services</loc>
+    <loc>https://www.smarttech.ng/services</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/web-development</loc>
+    <loc>https://www.smarttech.ng/services/web-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/mobile-app-development</loc>
+    <loc>https://www.smarttech.ng/services/mobile-app-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/game-development</loc>
+    <loc>https://www.smarttech.ng/services/game-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/blockchain-development</loc>
+    <loc>https://www.smarttech.ng/services/blockchain-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/product-design</loc>
+    <loc>https://www.smarttech.ng/services/product-design</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/ai-development</loc>
+    <loc>https://www.smarttech.ng/services/ai-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/mvp-development</loc>
+    <loc>https://www.smarttech.ng/services/mvp-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/2D-animations</loc>
+    <loc>https://www.smarttech.ng/services/2d-animations</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/3D-animations</loc>
+    <loc>https://www.smarttech.ng/services/3d-animations</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/2D-arts</loc>
+    <loc>https://www.smarttech.ng/services/2d-arts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/3D-modeling</loc>
+    <loc>https://www.smarttech.ng/services/3d-modeling</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/nft-marketplace-development</loc>
+    <loc>https://www.smarttech.ng/services/nft-marketplace-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/services/cybersecurity</loc>
+    <loc>https://www.smarttech.ng/services/cybersecurity</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries</loc>
+    <loc>https://www.smarttech.ng/industries</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/real-estate</loc>
+    <loc>https://www.smarttech.ng/industries/real-estate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/finance</loc>
+    <loc>https://www.smarttech.ng/industries/finance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/logistics</loc>
+    <loc>https://www.smarttech.ng/industries/logistics</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/education</loc>
+    <loc>https://www.smarttech.ng/industries/education</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/healthcare</loc>
+    <loc>https://www.smarttech.ng/industries/healthcare</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/ecommerce</loc>
+    <loc>https://www.smarttech.ng/industries/ecommerce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/b2b-software</loc>
+    <loc>https://www.smarttech.ng/industries/b2b-software</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/crm-development</loc>
+    <loc>https://www.smarttech.ng/industries/crm-development</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/automotive</loc>
+    <loc>https://www.smarttech.ng/industries/automotive</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/travel</loc>
+    <loc>https://www.smarttech.ng/industries/travel</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/fashion-and-apparel</loc>
+    <loc>https://www.smarttech.ng/industries/fashion-and-apparel</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/food</loc>
+    <loc>https://www.smarttech.ng/industries/food</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/manufacturing</loc>
+    <loc>https://www.smarttech.ng/industries/manufacturing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/legal</loc>
+    <loc>https://www.smarttech.ng/industries/legal</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/agriculture</loc>
+    <loc>https://www.smarttech.ng/industries/agriculture</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/industries/hospitality</loc>
+    <loc>https://www.smarttech.ng/industries/hospitality</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions</loc>
+    <loc>https://www.smarttech.ng/solutions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions/netsuite</loc>
+    <loc>https://www.smarttech.ng/solutions/netsuite</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions/sap-business-one</loc>
+    <loc>https://www.smarttech.ng/solutions/sap-business-one</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions/zoho-crm</loc>
+    <loc>https://www.smarttech.ng/solutions/zoho-crm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions/odoo</loc>
+    <loc>https://www.smarttech.ng/solutions/odoo</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/solutions/dynamics-365-business-central</loc>
+    <loc>https://www.smarttech.ng/solutions/dynamics-365-business-central</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects</loc>
+    <loc>https://www.smarttech.ng/projects</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/digistate</loc>
+    <loc>https://www.smarttech.ng/projects/digistate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/jpgc</loc>
+    <loc>https://www.smarttech.ng/projects/jpgc</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/jpgc-app</loc>
+    <loc>https://www.smarttech.ng/projects/jpgc-app</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/flatshare</loc>
+    <loc>https://www.smarttech.ng/projects/flatshare</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/dts</loc>
+    <loc>https://www.smarttech.ng/projects/dts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/geoplox</loc>
+    <loc>https://www.smarttech.ng/projects/geoplox</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/xabi</loc>
+    <loc>https://www.smarttech.ng/projects/xabi</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/lodapoint</loc>
+    <loc>https://www.smarttech.ng/projects/lodapoint</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/projects/mfm</loc>
+    <loc>https://www.smarttech.ng/projects/mfm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/blog</loc>
+    <loc>https://www.smarttech.ng/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/careers</loc>
+    <loc>https://www.smarttech.ng/careers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/contact</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://smarttechacademy.org/book-appointment</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://smarttechacademy.org/faq</loc>
+    <loc>https://www.smarttech.ng/referral</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/privacy-policy</loc>
+    <loc>https://www.smarttech.ng/contact</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.smarttech.ng/book-appointment</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.smarttech.ng/faq</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.smarttech.ng/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://smarttechacademy.org/terms</loc>
+    <loc>https://www.smarttech.ng/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

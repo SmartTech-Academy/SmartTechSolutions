@@ -1,0 +1,41 @@
+# SmartTech Solutions
+
+> SmartTech Solutions is a Lagos, Nigeria-based full-cycle software, AI, and blockchain
+> product studio. We design, build, and implement digital products and business platforms
+> for startups and growing businesses in Nigeria and beyond.
+
+## Priority services
+
+- **ERP & CRM implementation** (Odoo, Microsoft Dynamics 365 Business Central, NetSuite,
+  SAP Business One, Zoho CRM): https://www.smarttech.ng/solutions
+  - Odoo projects are delivered together with our associate company **Tekgenio**, an
+    official **Odoo Silver Partner** (https://www.odoo.com/partners/tekgenio-11262147).
+    SmartTech Solutions is not itself a certified Odoo partner; Tekgenio holds that
+    certification. We are a certified implementation partner for **Zoho CRM**.
+  - Odoo and Dynamics 365 Business Central ERP projects start from USD 4,000.
+- **MVP development**: https://www.smarttech.ng/services/mvp-development
+  - Simple MVP from USD 4,000 (6 to 10 weeks). Moderate Complexity MVP USD 10,001 to
+    25,000 (3 to 4 months). Complex MVP USD 25,001 and above (4 to 6 months).
+- **Web and mobile app development**: https://www.smarttech.ng/services/web-development
+  and https://www.smarttech.ng/services/mobile-app-development
+
+## Other services
+
+AI development, blockchain development, 2D/3D game development, 2D/3D animation and art,
+cybersecurity services, product design, NFT marketplace development. Full list:
+https://www.smarttech.ng/services
+
+## Key pages
+
+- Home: https://www.smarttech.ng/
+- About: https://www.smarttech.ng/about
+- Industries served: https://www.smarttech.ng/industries
+- Projects / case studies: https://www.smarttech.ng/projects
+- Contact: https://www.smarttech.ng/contact
+- Blog: https://blog.smarttech.ng
+
+## Contact
+
+- Email: hello@smarttech.ng
+- Phone: +234 803 443 6977
+- Address: No 9 Church Street, Shomolu, Lagos, Nigeria

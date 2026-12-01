@@ -11,7 +11,7 @@ const Services = ({ data }) => {
           <div className={"service-card service-card-6 variation-2 rbt-hover-02"}>
             <div className="inner">
               <div className="content">
-                <h4 className={`rbt-card-title`}>{item.title}</h4>
+                <h3 className={`rbt-card-title`}>{item.title}</h3>
                 <p className="has-medium-font-size"> {item.desc} </p>
               </div>
             </div>

@@ -8,25 +8,21 @@ import CounterData from "@/data/elements/counter.json";
 
 const Odometer = dynamic(() => import("react-odometerjs"), {
   ssr: false,
-  loading: () => <span>00</span>,
 });
+
+const FINAL = { projects: 200, talent: 350, clients: 410 };
 
 
 
 
 const HomePageCounter = ({ head }) => {
-  const [projects, setProjectsCount] = useState(0);
-  const [talent, setTalentCount] = useState(0);
-  const [clients, setClientsCount] = useState(0);
+  // Render the final numbers immediately (server-rendered, no JS needed), then
+  // swap to the animated Odometer once mounted, so a crawler/no-JS visitor
+  // and the very first paint both see "200" etc, never "00" or "0".
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const timeoutId = setTimeout(() => {
-      setProjectsCount(200);
-      setTalentCount(350);
-      setClientsCount(410);
-    }, 500);
-
-    return () => clearTimeout(timeoutId);
+    setMounted(true);
   }, []);
 
   return (
@@ -34,7 +30,7 @@ const HomePageCounter = ({ head }) => {
       {CounterData &&
         CounterData.counterSix.map((data, index) => (
           <div className="container" key={index}>
-            
+
             <CounterHead
               bgClass="bg-primary-opacity"
               mb="mb--40"
@@ -56,7 +52,7 @@ const HomePageCounter = ({ head }) => {
                       <div className="content">
                         <h2 className="counter">
                           <span className="odometer">
-                            <Odometer value={projects} />
+                            {mounted ? <Odometer value={FINAL.projects} /> : FINAL.projects}
                           </span>
                         </h2>
                         <span className="subtitle">{"Completed Projects"}</span>
@@ -71,7 +67,7 @@ const HomePageCounter = ({ head }) => {
                       <div className="content">
                         <h2 className="counter">
                           <span className="odometer">
-                            <Odometer value={talent} />
+                            {mounted ? <Odometer value={FINAL.talent} /> : FINAL.talent}
                           </span>
                         </h2>
                         <span className="subtitle">{"Designers and Developers"}</span>
@@ -86,7 +82,7 @@ const HomePageCounter = ({ head }) => {
                       <div className="content">
                         <h2 className="counter">
                           <span className="odometer">
-                            <Odometer value={clients} />
+                            {mounted ? <Odometer value={FINAL.clients} /> : FINAL.clients}
                           </span>
                         </h2>
                         <span className="subtitle">{"Satisfied Clients"}</span>

@@ -8,6 +8,7 @@ import Nav from "./Nav";
 import { useAppContext } from "@/context/Context";
 import { ROUTE } from "@/route/app_routes.js";
 import { CONFIG } from "@/app_config.js";
+import { telHref } from "@/helper/Utilities";
 import { XIcon, TikTokIcon } from "@/my_components/_Global/SocialIcons";
 
 const MobileMenu = () => {
@@ -27,7 +28,7 @@ const MobileMenu = () => {
                       width={152}
                       height={50}
                       priority={true}
-                      alt="SmartTech Official Logo"
+                      alt="SmartTech Solutions Logo"
                     />
                   ) : (
                     <Image
@@ -35,7 +36,7 @@ const MobileMenu = () => {
                       width={152}
                       height={50}
                       priority={true}
-                      alt="SmartTech Official Logo"
+                      alt="SmartTech Solutions Logo"
                     />
                   )}
                 </Link>
@@ -59,7 +60,7 @@ const MobileMenu = () => {
                 </Link>
               </li>
               <li>
-                <Link href={`tel:${CONFIG.PHONE_1}`}>
+                <Link href={telHref(CONFIG.PHONE_1)}>
                   <i className="feather-phone"></i>{CONFIG.PHONE_1}
                 </Link>
               </li>
@@ -80,7 +81,7 @@ const MobileMenu = () => {
             </div>
 
             <div className="social-share-wrapper">
-              <span className="rbt-short-title d-block">Find With Us</span>
+              <span className="rbt-short-title d-block">Follow Us</span>
               <ul className="social-icon social-default transparent-with-border justify-content-start mt--20">
                 <li>
                   <Link href={ROUTE.FACEBOOK} target="_blank" rel="noopener noreferrer">

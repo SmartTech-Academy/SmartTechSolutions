@@ -24,8 +24,14 @@ const ReadArticleIcon = () => (
  * "Latest News" widget (BlogGridMinimal) that appears further down most of
  * these same pages, so a post never shows up twice on one page.
  */
-const BlogWidget = ({ extra_class }) => {
-  const { posts, loading } = useRecentPosts(4, null, "NEWS");
+const BlogWidget = ({ extra_class, initialPosts }) => {
+  // When a page's own getStaticProps already fetched posts server-side (so
+  // crawlers/no-JS visitors see real content, not an empty shell), skip the
+  // client-side fetch entirely and render those straight away.
+  const hasInitialPosts = Array.isArray(initialPosts);
+  const { posts: fetchedPosts, loading: fetching } = useRecentPosts(4, null, "NEWS", hasInitialPosts);
+  const posts = hasInitialPosts ? initialPosts : fetchedPosts;
+  const loading = hasInitialPosts ? false : fetching;
   const [lead, ...rest] = posts;
 
   if (!loading && posts.length === 0) return null;

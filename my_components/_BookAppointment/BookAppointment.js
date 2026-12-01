@@ -9,6 +9,7 @@ import FormAlert from "@/my_components/_Global/FormAlert";
 import AltchaWidget from "@/my_components/_Global/AltchaWidget";
 
 import { CONFIG } from "@/app_config.js";
+import { telHref } from "@/helper/Utilities";
 import { postToBackend, getFormRenderedAt } from "@/helper/api";
 
 import heroBg from "@/public/app_images/banner/book_appointment_hero_bg.webp";
@@ -504,7 +505,7 @@ const BookAppointment = () => {
 
                 <div className="rbt-appointment-direct">
                   <span>Prefer to reach us directly?</span>
-                  <Link href={`tel:${CONFIG.PHONE_1}`}>
+                  <Link href={telHref(CONFIG.PHONE_1)}>
                     <i className="feather-phone"></i> {CONFIG.PHONE_1}
                   </Link>
                   <Link href={`mailto:${CONFIG.EMAIL_1}`}>

@@ -16,6 +16,7 @@ import Brands2 from "../TrustedByBrands/Brands2";
 import dynamic from "next/dynamic";
 
 import AboutUsBanner from "./sections/AboutUsBanner";
+import LeadershipSection from "./LeadershipSection";
 
 // Dynamically import Odometer with SSR disabled
 const Odometer = dynamic(() => import("react-odometerjs"), {
@@ -137,6 +138,8 @@ const SmartTechAcademy = () => {
                         <HomePageCounter />
                     </CounterSection>
                 </div>
+
+                <LeadershipSection />
 
 
 

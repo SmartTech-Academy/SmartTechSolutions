@@ -30,6 +30,7 @@ import Newsletter_2 from "@/my_components/Newsletters/Newsletter_2";
 import HomepageServices from "./Home-Sections/HomepageServices";
 import CounterSection from "@/my_components/Counters/CounterSection";
 import ScrollRevealSection from "@/my_components/_Global/ScrollRevealSection";
+import EnquiryForm from "@/my_components/_Global/EnquiryForm";
 import LazyImage from "@/my_components/_Global/LazyImage";
 
 
@@ -57,11 +58,11 @@ import journeyBg from "@/public/app_images/bg/agile_office_journey_bg.webp";
 
 
 
-const homepageServices = HomepageServicesData.services.slice(0, 6);
+const homepageServices = HomepageServicesData.services.slice(0, 8);
 
 
 
-const HomePageContents = () => {
+const HomePageContents = ({ newsPosts, blogPosts }) => {
 
   useEffect(() => {
     sal({
@@ -301,6 +302,12 @@ const HomePageContents = () => {
 
 
 
+        <div className="rbt-section-gap">
+          <div className="container">
+            <EnquiryForm source="homepage" />
+          </div>
+        </div>
+
         <div className="rbt-testimonial-area bg-color-white rbt-section-gapTop overflow-hidden">
           <div className="wrapper">
             <div className="container">
@@ -308,7 +315,7 @@ const HomePageContents = () => {
                 <div className="col-lg-12">
                   <div className="section-title text-center mb--10">
                     <h2 className="title">
-                    {"Our clients simply love what we do"} <br/> <span className="theme-gradient">{"No joking - here's the proof!"}</span>
+                    <span className="theme-gradient">{"What our clients say"}</span>
                     </h2>
                   </div>
                 </div>
@@ -437,7 +444,7 @@ const HomePageContents = () => {
               </div>
             </div>
 
-            <BlogWidget extra_class="" />
+            <BlogWidget extra_class="" initialPosts={blogPosts} />
           </div>
         </div>
 
@@ -464,7 +471,7 @@ const HomePageContents = () => {
                           <div className="section-title text-start">
                           <h2 className="title color-white">Latest News</h2>
                           <p className="description color-white-off mt--20">
-                              Learning communicate to global world and build Link bright future and career development, increase your skill with our histudy.
+                              The latest updates, insights, and announcements from the SmartTech Solutions team.
                           </p>
                           </div>
                       </div>
@@ -478,7 +485,7 @@ const HomePageContents = () => {
                       </div>
                   </div>
                   
-                  <BlogGridMinimal />
+                  <BlogGridMinimal initialPosts={newsPosts} />
               </div>
           </div>
         </div>

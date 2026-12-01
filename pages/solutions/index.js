@@ -17,7 +17,7 @@ const SolutionsPage = () => {
     <>
       <PageHead
         title="ERP & CRM Solutions | SmartTech Solutions"
-        description="SmartTech Solutions is a certified implementation partner for NetSuite, SAP Business One, Zoho CRM, Odoo, and Microsoft Dynamics 365 Business Central."
+        description="SmartTech Solutions implements NetSuite, SAP Business One, Zoho CRM, Odoo, and Dynamics 365 Business Central. Free consultation in Lagos."
         image="/app_images/solutions/netsuite.webp"
         path="/solutions"
       />

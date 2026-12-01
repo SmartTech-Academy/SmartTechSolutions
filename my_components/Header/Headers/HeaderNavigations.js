@@ -74,7 +74,7 @@ const HeaderNavigations = ({ headerType, gapSpaceBetween, sticky, headerSticky, 
                         width={152}
                         height={50}
                         priority={true}
-                        alt="SmartTech Official Logo"
+                        alt="SmartTech Solutions Logo"
                       />
                     ) : (
                       <Image
@@ -82,7 +82,7 @@ const HeaderNavigations = ({ headerType, gapSpaceBetween, sticky, headerSticky, 
                         width={152}
                         height={50}
                         priority={true}
-                        alt="SmartTech Official Logo"
+                        alt="SmartTech Solutions Logo"
                       />
                     )}
                   </Link>

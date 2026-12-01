@@ -17,6 +17,8 @@ import MobileIndustriesShowcase from "./sections/MobileIndustriesShowcase";
 import MobileReadyCta from "./sections/MobileReadyCta";
 import ServiceWhyVisual from "./sections/ServiceWhyVisual";
 import MobileFaqVisual from "./sections/MobileFaqVisual";
+import EnquiryForm from "@/my_components/_Global/EnquiryForm";
+import FaqSchema from "@/my_components/_Global/FaqSchema";
 
 // RADUX STORE
 import { useAppContext } from "@/context/Context";
@@ -37,6 +39,7 @@ const MobileAppDevelopmentServices = () => {
 
   return (
     <>
+      <FaqSchema faqs={FaqData.mobile_app_dev_faqs} />
       {/* ══════════════ HERO, heading + real-project screen collage ══════════════ */}
       <div className="rbt-banner-area rbt-banner-8 variation-02 breadcrumb-image-container breadcrumb-style-max-width">
         <div className="container">
@@ -223,6 +226,13 @@ const MobileAppDevelopmentServices = () => {
         </div>
       </div>
 
+      {/* ══════════════ QUICK ENQUIRY ══════════════ */}
+      <div className="rbt-section-gap">
+        <div className="container">
+          <EnquiryForm source="service-mobile-app-development" />
+        </div>
+      </div>
+
       {/* ══════════════ TESTIMONIALS ══════════════ */}
       <div className="rbt-testimonial-area bg-color-white rbt-section-gapBottom overflow-hidden">
         <div className="wrapper">
@@ -231,8 +241,7 @@ const MobileAppDevelopmentServices = () => {
               <div className="col-lg-12">
                 <div className="section-title text-center mb--10">
                   <h2 className="title">
-                    Our clients simply love what we do <br />
-                    <span className="theme-gradient">No joking - here&apos;s the proof!</span>
+                    <span className="theme-gradient">What our clients say</span>
                   </h2>
                 </div>
               </div>

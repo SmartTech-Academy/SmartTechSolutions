@@ -18,7 +18,8 @@ const SolutionsHub = () => {
               We don&apos;t just build custom software, we implement the leading ERP and CRM
               platforms your business already runs on, configured, migrated, and supported by a
               team that understands the software underneath, not just the checkout page. We hold
-              certified partner status with Odoo and Zoho, and run hands-on specialist
+              certified partner status with Zoho, deliver Odoo together with our associate
+              company Tekgenio (an official Odoo Silver Partner), and run hands-on specialist
               implementations across NetSuite, SAP Business One, and Microsoft Dynamics 365.
             </p>
           </ScrollRevealSection>
@@ -39,6 +40,10 @@ const SolutionsHub = () => {
                     {solution.isPartner ? (
                       <span className="sol-hub-card__partner-tag">
                         <i className="feather-award"></i> Certified partner
+                      </span>
+                    ) : solution.deliveryPartner ? (
+                      <span className="sol-hub-card__partner-tag">
+                        <i className="feather-award"></i> With {solution.deliveryPartner.name}, {solution.deliveryPartner.tier} Partner
                       </span>
                     ) : null}
                     <span className="sol-hub-card__icon">

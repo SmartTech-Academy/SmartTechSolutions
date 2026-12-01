@@ -36,10 +36,11 @@ const Testimonial_1 = () => {
                           <div className="clint-info-wrapper">
                             <div className="thumb">
                               <Image
-                                src={item.client}
+                                src={item.client || logo.src}
                                 width={160}
                                 height={160}
-                                alt={`Photo of ${item.title}`}
+                                style={item.client ? undefined : { objectFit: "contain" }}
+                                alt={item.client ? `Photo of ${item.title}` : `${logo.name} logo`}
                               />
                             </div>
                             <div className="client-info">
@@ -87,10 +88,11 @@ const Testimonial_1 = () => {
                           <div className="clint-info-wrapper">
                             <div className="thumb">
                               <Image
-                                src={item.client}
+                                src={item.client || logo.src}
                                 width={160}
                                 height={160}
-                                alt={`Photo of ${item.title}`}
+                                style={item.client ? undefined : { objectFit: "contain" }}
+                                alt={item.client ? `Photo of ${item.title}` : `${logo.name} logo`}
                               />
                             </div>
                             <div className="client-info">

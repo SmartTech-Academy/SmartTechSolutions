@@ -65,6 +65,7 @@ import { CONFIG } from "@/app_config.js";
 import GlobalImageLoadingEffect from "@/my_components/_Global/GlobalImageLoadingEffect";
 import RouteTransition from "@/my_components/_Global/RouteTransition";
 import RouteProgressBar from "@/my_components/_Global/RouteProgressBar";
+import WhatsAppFloatButton from "@/my_components/_Global/WhatsAppFloatButton";
 
 export default function App({ Component, pageProps }) {
   useEffect(() => {
@@ -82,6 +83,7 @@ export default function App({ Component, pageProps }) {
         <RouteTransition>
           <Component {...pageProps} />
         </RouteTransition>
+        <WhatsAppFloatButton />
       </Context>
 
       {/* Google Analytics (gtag.js), afterInteractive: fires once the page

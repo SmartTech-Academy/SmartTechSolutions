@@ -1,8 +1,9 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 
-import { image_url } from "@/helper/Utilities";
+import { image_url, whatsappHref } from "@/helper/Utilities";
 import { postToBackend, getFormRenderedAt } from "@/helper/api";
+import { CONFIG } from "@/app_config.js";
 import Honeypot from "@/my_components/_Global/Honeypot";
 import FormAlert from "@/my_components/_Global/FormAlert";
 import AltchaWidget from "@/my_components/_Global/AltchaWidget";
@@ -21,6 +22,7 @@ const INITIAL_FORM_STATE = {
 
 const ContactForm = ({ gap }) => {
 
+  const whatsappLink = whatsappHref(CONFIG.WHATSAPP_NUMBER);
   const [formData, setFormData] = useState(INITIAL_FORM_STATE);
   const [honeypot, setHoneypot] = useState("");
   const [submitState, setSubmitState] = useState({ status: null, message: "" });
@@ -103,7 +105,7 @@ const ContactForm = ({ gap }) => {
                   <Honeypot value={honeypot} onChange={(event) => setHoneypot(event.target.value)} />
 
                   <div className="form-group form-group-premium">
-                    <label htmlFor="contact-name" className="form-label-premium">Full Name</label>
+                    <label htmlFor="contact-name" className="form-label-premium">Full Name <span className="rbt-required">*</span></label>
                     <div className="input-wrap">
                       <i className="feather-user input-icon"></i>
                       <input
@@ -120,7 +122,7 @@ const ContactForm = ({ gap }) => {
                   </div>
 
                   <div className="form-group form-group-premium">
-                    <label htmlFor="contact-email" className="form-label-premium">Email Address</label>
+                    <label htmlFor="contact-email" className="form-label-premium">Email Address <span className="rbt-required">*</span></label>
                     <div className="input-wrap">
                       <i className="feather-mail input-icon"></i>
                       <input
@@ -153,7 +155,7 @@ const ContactForm = ({ gap }) => {
                   </div>
 
                   <div className="form-group form-group-premium">
-                    <label htmlFor="subject" className="form-label-premium">Reason for contacting us</label>
+                    <label htmlFor="subject" className="form-label-premium">Reason for contacting us <span className="rbt-required">*</span></label>
                     <div className="input-wrap">
                       <i className="feather-edit-3 input-icon"></i>
                       <input
@@ -170,7 +172,7 @@ const ContactForm = ({ gap }) => {
                   </div>
 
                   <div className="form-group form-group-premium">
-                    <label htmlFor="contact-message" className="form-label-premium">Message</label>
+                    <label htmlFor="contact-message" className="form-label-premium">Message <span className="rbt-required">*</span></label>
                     <div className="input-wrap input-wrap-textarea">
                       <i className="feather-message-square input-icon input-icon-textarea"></i>
                       <textarea
@@ -216,6 +218,15 @@ const ContactForm = ({ gap }) => {
                       </span>
                     </button>
                     <FormAlert status={submitState.status} message={submitState.message} />
+                    <p className="rbt-form-privacy-note mt--15">
+                      We only use your details to respond to this enquiry, never for anything else.
+                      {whatsappLink ? (
+                        <>
+                          {" "}Prefer to chat instead?{" "}
+                          <a href={whatsappLink} target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>.
+                        </>
+                      ) : null}
+                    </p>
                   </div>
                 </form>
               </div>

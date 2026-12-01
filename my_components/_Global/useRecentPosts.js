@@ -23,12 +23,14 @@ import { useEffect, useState } from "react";
  * already showing elsewhere on the same page (e.g. "NEWS"). Only one of the
  * two is ever passed by a given caller.
  */
-const useRecentPosts = (count = 4, category = null, excludeCategory = null) => {
+const useRecentPosts = (count = 4, category = null, excludeCategory = null, skip = false) => {
   const [posts, setPosts] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!skip);
   const [error, setError] = useState(null);
 
   useEffect(() => {
+    if (skip) return;
+
     let cancelled = false;
 
     setLoading(true);
@@ -57,7 +59,7 @@ const useRecentPosts = (count = 4, category = null, excludeCategory = null) => {
     return () => {
       cancelled = true;
     };
-  }, [count, category, excludeCategory]);
+  }, [count, category, excludeCategory, skip]);
 
   return { posts, loading, error };
 };

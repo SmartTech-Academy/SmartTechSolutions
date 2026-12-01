@@ -5,6 +5,8 @@ import { image_url } from "@/helper/Utilities";
 import ScrollRevealSection from "@/my_components/_Global/ScrollRevealSection";
 import LazyImage from "@/my_components/_Global/LazyImage";
 import Brands2 from "@/my_components/TrustedByBrands/Brands2";
+import FaqSchema from "@/my_components/_Global/FaqSchema";
+import EnquiryForm from "@/my_components/_Global/EnquiryForm";
 import SpecialistAvatar from "./SpecialistAvatar";
 
 // Universal 5-phase engagement roadmap, true of every ERP/CRM rollout we
@@ -14,7 +16,7 @@ const ROADMAP = [
   { num: "01", title: "Discover", desc: "Map your current processes, data, and integration points before a single screen gets configured." },
   { num: "02", title: "Configure", desc: "Build out modules, workflows, and user roles around how your team actually works, not a generic default." },
   { num: "03", title: "Migrate", desc: "Move and validate historical data with a full reconciliation pass, nothing silently lost in transit." },
-  { num: "04", title: "Go-live", desc: "A structured cutover with staff training built in, not a system handoff and a wave goodbye." },
+  { num: "04", title: "Go-live", desc: "A structured cutover with staff training built in. We stay with you after go-live." },
   { num: "05", title: "Support", desc: "Ongoing optimization after launch, since real day-to-day usage always surfaces refinements a demo never shows." },
 ];
 
@@ -33,6 +35,7 @@ const SolutionPageTemplate = ({ solution }) => {
 
   return (
     <main className="rbt-main-wrapper sol-page" style={{ "--sol-accent": solution.accent }}>
+      <FaqSchema faqs={solution.faqs} />
       {/* ══════════════ HERO, light editorial split, product panel ══════════════ */}
       <section className="sol-hero-v2">
         <span className="sol-hero-v2__pattern" aria-hidden="true" />
@@ -46,6 +49,17 @@ const SolutionPageTemplate = ({ solution }) => {
                 </span>
                 <h1 className="sol-hero-v2__title">{solution.heroTitle}</h1>
                 <p className="sol-hero-v2__desc">{solution.heroDesc}</p>
+
+                {solution.deliveryPartner ? (
+                  <a
+                    className="sol-hero-v2__partner-badge"
+                    href={solution.deliveryPartner.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i className="feather-award"></i> {solution.name} {solution.deliveryPartner.tier} Partner via {solution.deliveryPartner.name}
+                  </a>
+                ) : null}
 
                 <div className="rbt-button-group">
                   <Link className="rbt-btn btn-gradient hover-icon-reverse" href={ROUTE.appointment}>
@@ -97,6 +111,56 @@ const SolutionPageTemplate = ({ solution }) => {
           </div>
         </div>
       </section>
+
+      {/* ══════════════ DELIVERY PARTNER, e.g. Odoo + Tekgenio ══════════════ */}
+      {solution.deliveryPartner ? (
+        <section className="sol-section sol-delivery-partner bg-color-extra2">
+          <div className="container">
+            <ScrollRevealSection className="sol-section__head">
+              <span className="subtitle bg-primary-opacity">How we deliver {solution.name}</span>
+              <h2 className="title">SmartTech Solutions + {solution.deliveryPartner.name}</h2>
+              <p className="description has-medium-font-size mt--10">
+                We execute our {solution.name} projects through our associate company,{" "}
+                <strong>{solution.deliveryPartner.name}, an official {solution.name} {solution.deliveryPartner.tier} Partner</strong>.
+                You get the best of both companies in one project, with one contract and one project manager.
+              </p>
+            </ScrollRevealSection>
+
+            <div className="row g-5">
+              <div className="col-lg-4">
+                <ScrollRevealSection className="sol-delivery-partner__card">
+                  <h4>From {solution.deliveryPartner.name}, the {solution.name} partner</h4>
+                  <ul className="rbt-list-style-1">
+                    <li><i className="feather-check"></i> {solution.name}-certified consultants and {solution.name}&apos;s official implementation standards</li>
+                    <li><i className="feather-check"></i> Official {solution.name} licensing and a clear upgrade path as new versions release</li>
+                    <li><i className="feather-check"></i> A direct line into the {solution.name} partner network when an issue needs escalation</li>
+                  </ul>
+                </ScrollRevealSection>
+              </div>
+              <div className="col-lg-4">
+                <ScrollRevealSection className="sol-delivery-partner__card" style={{ "--reveal-delay": "0.06s" }}>
+                  <h4>From SmartTech Solutions, your team in Lagos</h4>
+                  <ul className="rbt-list-style-1">
+                    <li><i className="feather-check"></i> On-site discovery, training, and go-live support in your office, in your time zone</li>
+                    <li><i className="feather-check"></i> Deep knowledge of how Nigerian businesses run: naira pricing, local tax and payment flows, and the way your teams actually work</li>
+                    <li><i className="feather-check"></i> In-house engineers who build what {solution.name} doesn&apos;t do out of the box: custom modules, web and mobile apps, and integrations with the tools you already use</li>
+                  </ul>
+                </ScrollRevealSection>
+              </div>
+              <div className="col-lg-4">
+                <ScrollRevealSection className="sol-delivery-partner__card" style={{ "--reveal-delay": "0.12s" }}>
+                  <h4>What that means for you</h4>
+                  <ul className="rbt-list-style-1">
+                    <li><i className="feather-check"></i> Certified {solution.name} quality without an offshore-only relationship</li>
+                    <li><i className="feather-check"></i> One accountable partner from first workshop to long-term support</li>
+                    <li><i className="feather-check"></i> An ERP that fits your business on day one and keeps growing with it</li>
+                  </ul>
+                </ScrollRevealSection>
+              </div>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {/* ══════════════ ABOUT THE PLATFORM ══════════════ */}
       <section className="sol-section">
@@ -225,13 +289,20 @@ const SolutionPageTemplate = ({ solution }) => {
                 <p>
                   {solution.isPartner
                     ? `Formally certified on ${solution.fullName}, not a generalist consultant learning on your project.`
-                    : `A team with real, repeated ${solution.fullName} implementation mileage across finance, operations, and migration work.`}
+                    : `A team that implements ${solution.fullName} hands-on across finance, operations, and migration work, not a generalist consultant learning on your project.`}
                 </p>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      {/* ══════════════ QUICK ENQUIRY ══════════════ */}
+      <div className="sol-section rbt-section-gap">
+        <div className="container">
+          <EnquiryForm source={`solution-${solution.slug}`} />
+        </div>
+      </div>
 
       {/* ══════════════ TRUSTED BY ══════════════ */}
       <div className="rbt-brand-area bg-color-white sol-trusted-brands">
@@ -245,7 +316,7 @@ const SolutionPageTemplate = ({ solution }) => {
         <div className="container">
           <ScrollRevealSection className="sol-section__head">
             <span className="subtitle bg-primary-opacity">Common questions</span>
-            <h2 className="title">FAQ, {solution.name} implementation</h2>
+            <h2 className="title">{solution.name} implementation: frequently asked questions</h2>
           </ScrollRevealSection>
 
           <div className="row g-5 justify-content-center">
@@ -253,7 +324,7 @@ const SolutionPageTemplate = ({ solution }) => {
               <div className="rbt-accordion-style rbt-accordion-01 rbt-accordion-06 accordion" id={`sol-faq-${solution.slug}`}>
                 {solution.faqs.map((item, index) => (
                   <div className="accordion-item card" key={item.q}>
-                    <h2 className="accordion-header card-header" id={`sol-faq-h-${solution.slug}-${index}`}>
+                    <h3 className="accordion-header card-header" id={`sol-faq-h-${solution.slug}-${index}`}>
                       <button
                         className={`accordion-button ${index !== 0 ? "collapsed" : ""}`}
                         type="button"
@@ -264,7 +335,7 @@ const SolutionPageTemplate = ({ solution }) => {
                       >
                         {item.q}
                       </button>
-                    </h2>
+                    </h3>
                     <div
                       id={`sol-faq-c-${solution.slug}-${index}`}
                       className={`accordion-collapse collapse ${index === 0 ? "show" : ""}`}
@@ -288,11 +359,11 @@ const SolutionPageTemplate = ({ solution }) => {
         <div className="container">
           <ScrollRevealSection className="sol-cta__inner">
             <h2 className="title">Ready to implement {solution.name}?</h2>
-            <p>Tell us about your business, we&apos;ll scope the right rollout plan, not a generic one.</p>
+            <p>Tell us about your business. We&apos;ll scope the right rollout plan, not a generic one.</p>
             <div className="rbt-button-group justify-content-center">
               <Link className="rbt-btn btn-gradient hover-icon-reverse" href={ROUTE.appointment}>
                 <span className="icon-reverse-wrapper">
-                  <span className="btn-text">Get Started Now!</span>
+                  <span className="btn-text">Book a Free Consultation</span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                   <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                 </span>

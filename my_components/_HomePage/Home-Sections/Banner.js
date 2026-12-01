@@ -4,6 +4,7 @@ import Typed from "typed.js";
 
 import { ROUTE } from "@/route/app_routes.js";
 import { CONFIG } from "@/app_config.js";
+import { whatsappHref } from "@/helper/Utilities";
 
 const HERO_STATS = [
   { value: "200+", label: "Projects Delivered" },
@@ -13,6 +14,7 @@ const HERO_STATS = [
 
 export const Banner = () => {
   const typedRef = useRef(null);
+  const whatsappLink = whatsappHref(CONFIG.WHATSAPP_NUMBER);
 
   useEffect(() => {
     const typed = new Typed(typedRef.current, {
@@ -85,7 +87,7 @@ export const Banner = () => {
                 style={{ "--wonder-delay": "0.22s" }}
                 onAnimationEnd={clearAnimation}
               >
-                We build{" "}
+                We build the systems{" "}
                 <span className="theme-gradient rbt-hero-typed-wrap">
                   <span ref={typedRef} />
                 </span>
@@ -97,9 +99,9 @@ export const Banner = () => {
                 style={{ "--wonder-delay": "0.4s" }}
                 onAnimationEnd={clearAnimation}
               >
-                Your reliable development partner with one goal in focus: products that deliver
-                enduring value and drive profitability. We transform industries with robust,
-                creative digital solutions.
+                ERP, MVPs, and web and mobile apps for startups and growing businesses in Lagos
+                and beyond, built by a reliable development partner focused on enduring value and
+                profitability.
               </p>
 
               <div
@@ -109,18 +111,28 @@ export const Banner = () => {
               >
                 <Link prefetch={false} className="rbt-btn btn-white hover-icon-reverse" href={ROUTE.appointment}>
                   <div className="icon-reverse-wrapper">
-                    <span className="btn-text">Lets Talk About Your Project</span>
+                    <span className="btn-text">Book a Free Consultation</span>
                     <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                     <span className="btn-icon"><i className="feather-arrow-right"></i></span>
                   </div>
                 </Link>
-                <Link prefetch={false} className="rbt-btn btn-border color-white hover-icon-reverse" href={ROUTE.service}>
-                  <div className="icon-reverse-wrapper">
-                    <span className="btn-text">Our Services</span>
-                    <span className="btn-icon"><i className="feather-arrow-right"></i></span>
-                    <span className="btn-icon"><i className="feather-arrow-right"></i></span>
-                  </div>
-                </Link>
+                {whatsappLink ? (
+                  <a className="rbt-btn btn-border color-white hover-icon-reverse" href={whatsappLink} target="_blank" rel="noopener noreferrer">
+                    <div className="icon-reverse-wrapper">
+                      <span className="btn-text">Chat on WhatsApp</span>
+                      <span className="btn-icon"><i className="feather-arrow-right"></i></span>
+                      <span className="btn-icon"><i className="feather-arrow-right"></i></span>
+                    </div>
+                  </a>
+                ) : (
+                  <Link prefetch={false} className="rbt-btn btn-border color-white hover-icon-reverse" href={ROUTE.service}>
+                    <div className="icon-reverse-wrapper">
+                      <span className="btn-text">Our Services</span>
+                      <span className="btn-icon"><i className="feather-arrow-right"></i></span>
+                      <span className="btn-icon"><i className="feather-arrow-right"></i></span>
+                    </div>
+                  </Link>
+                )}
               </div>
 
               <div

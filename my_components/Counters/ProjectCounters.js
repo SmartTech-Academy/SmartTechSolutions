@@ -4,24 +4,19 @@ import dynamic from "next/dynamic";
 
 const Odometer = dynamic(() => import("react-odometerjs"), {
   ssr: false,
-  loading: () => <span>00</span>,
 });
 
 
-
-
-
+// Renders the final counts immediately (server-rendered, no "00" flash
+// before JS loads), then swaps to the animated Odometer once mounted.
 const ProjectCounters = ({ name_1, counter_1, name_2, counter_2, name_3, counter_3 }) => {
 
-  // State to store three different counter values
-  const [counts, setCounts] = useState([0, 0, 0]);
+  const [mounted, setMounted] = useState(false);
+  const counts = [counter_1, counter_2, counter_3];
   const info = [name_1, name_2, name_3];
 
   useEffect(() => {
-    setTimeout(() => {
-      // Update counters dynamically
-      setCounts([counter_1, counter_2, counter_3]); 
-    }, 500); // Delay to trigger animation
+    setMounted(true);
   }, []);
 
 
@@ -36,7 +31,7 @@ const ProjectCounters = ({ name_1, counter_1, name_2, counter_2, name_3, counter
                 <div className="content">
                   <h2 className="counter">
                     <span className="odometer">
-                      <Odometer value={count} />
+                      {mounted ? <Odometer value={count} /> : count}
                     </span>
                   </h2>
                   <span className="subtitle">{info[index]}</span>

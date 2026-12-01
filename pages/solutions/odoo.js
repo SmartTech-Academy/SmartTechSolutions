@@ -19,8 +19,8 @@ const OdooSolutionPage = () => {
   return (
     <>
       <PageHead
-        title={`${solution.fullName} Implementation Partner | SmartTech Solutions`}
-        description={solution.heroDesc}
+        title={`${solution.eyebrow} | SmartTech Solutions`}
+        description={solution.metaDescription}
         image={solution.heroImage}
         path={solution.href}
       />

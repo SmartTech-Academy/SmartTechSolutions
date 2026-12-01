@@ -28,11 +28,11 @@ const ServiceFaq = ({ data, visual }) => {
                   <div className="accordion" id="tutionaccordionExamplea1">
                     {data.faqBody.map((item, innerIndex) => (
                       <div className="accordion-item card" key={innerIndex}>
-                        <h2 className="accordion-header card-header" id={item.heading}>
+                        <h3 className="accordion-header card-header" id={item.heading}>
                           <button className={`accordion-button ${ !item.collapsed ? "collapsed" : "" }`} type="button" data-bs-toggle="collapse" data-bs-target={`#${item.collapse}`} aria-expanded={item.expanded} aria-controls={item.collapse}>
                             {item.subTitle}
                           </button>
-                        </h2>
+                        </h3>
                         <div id={item.collapse} className={`accordion-collapse collapse ${item.show ? "show" : "" }`} aria-labelledby={item.heading} data-bs-parent="#tutionaccordionExamplea1">
                           <div className="accordion-body card-body">
                             {dangerouslySetInnerHTML(item.text)}
