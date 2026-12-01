@@ -144,6 +144,14 @@ const HomePageContents = ({ newsPosts, blogPosts }) => {
 
               <HomepageServices services={homepageServices} />
 
+              <p className="rbt-homepage-services-links text-center mt--30">
+                <Link href={ROUTE.odoo_solution}>Odoo ERP implementation</Link>
+                <span aria-hidden="true"> &middot; </span>
+                <Link href={ROUTE.dynamics_365_bc_solution}>Dynamics 365 Business Central implementation</Link>
+                <span aria-hidden="true"> &middot; </span>
+                <Link href={ROUTE.mvp_development_service}>MVP development</Link>
+              </p>
+
               <div className="row">
                 <div className="col-lg-12">
                   <div className="load-more-btn mt--60 text-center">

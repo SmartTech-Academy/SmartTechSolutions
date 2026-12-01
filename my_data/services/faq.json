@@ -57,7 +57,7 @@
           "collapsed": false,
           "show": false,
           "subTitle": "How do we get started?",
-          "text": "Reach out at info@smarttechacademy.org or book a call, we start with a short discovery conversation and a security posture review before recommending a scope of work."
+          "text": "Reach out at hello@smarttech.ng or book a call, we start with a short discovery conversation and a security posture review before recommending a scope of work."
         }
       ]
     }
@@ -129,7 +129,7 @@
           "collapsed": false,
           "show": false,
           "subTitle": "How do I get started with my web development project?",
-          "text": "Simply reach out to us at info@smarttechacademy.org, with your ideas and goals. We'll schedule a consultation to discuss your project in detail and provide you with a proposal tailored to your needs."
+          "text": "Simply reach out to us at hello@smarttech.ng, with your ideas and goals. We'll schedule a consultation to discuss your project in detail and provide you with a proposal tailored to your needs."
         }
       ]
     }
@@ -165,7 +165,7 @@
           "collapsed": false,
           "show": false,
           "subTitle": "How much does iPhone and Android app development cost?",
-          "text": "Partnering with a reputable iOS or Android app development company can cost upwards of $20K, though this varies depending on factors like technology, team size, and project timelines. For an accurate quote, visit our website or reach out to us at info@smarttechacademy.org."
+          "text": "Partnering with a reputable iOS or Android app development company can cost upwards of $20K, though this varies depending on factors like technology, team size, and project timelines. For an accurate quote, visit our website or reach out to us at hello@smarttech.ng."
         },
         {
           "collapse": "tutioncollapseFour",
@@ -201,7 +201,16 @@
           "collapsed": false,
           "show": false,
           "subTitle": "How do I get started with my Mobile App Development project?",
-          "text": "Simply reach out to us at info@smarttechacademy.org, with your ideas and goals. We'll schedule a consultation to discuss your project in detail and provide you with a proposal tailored to your needs."
+          "text": "Simply reach out to us at hello@smarttech.ng, with your ideas and goals. We'll schedule a consultation to discuss your project in detail and provide you with a proposal tailored to your needs."
+        },
+        {
+          "collapse": "tutioncollapseEight",
+          "heading": "tutionheadingEight",
+          "expanded": false,
+          "collapsed": false,
+          "show": false,
+          "subTitle": "Are you a mobile app development company based in Lagos, Nigeria?",
+          "text": "Yes, SmartTech Solutions is based in Lagos and builds Android and iOS apps for businesses across Nigeria and internationally, with the team available for in-person meetings and on-site discovery."
         }
       ]
     }

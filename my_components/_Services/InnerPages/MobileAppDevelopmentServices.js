@@ -45,7 +45,7 @@ const MobileAppDevelopmentServices = () => {
         <div className="container">
           <div className="breadcrumb-content-top text-left rbt-reveal" style={{ "--reveal-delay": "0.05s" }}>
             <h1 className="title">
-              <span className="theme-gradient">Mobile App</span> Development Services
+              <span className="theme-gradient">Mobile App Development</span> Company in Lagos, Nigeria
             </h1>
             <p className="description has-medium-font-size mt--20">
               Empower your business with expertly crafted Android and iPhone apps built by our
@@ -256,6 +256,28 @@ const MobileAppDevelopmentServices = () => {
 
       {/* ══════════════ READY-TO-START CTA, dark accent-grid + phone mockup ══════════════ */}
       <MobileReadyCta />
+
+      {/* ══════════════ PRICING ══════════════
+          TODO (team): confirm "from" price tiers for Simple/Moderate/Complex mobile
+          apps before the Jan campaign, mirroring the MVP page's tier structure.
+          Until then this states scope-based pricing honestly instead of inventing
+          numbers. */}
+      <div className="rbt-section-gap bg-color-extra2">
+        <div className="container">
+          <ScrollRevealSection className="row mb--40">
+            <div className="col-lg-12 text-center">
+              <span className="subtitle bg-primary-opacity">Pricing</span>
+              <h2 className="title">What does mobile app development cost?</h2>
+              <p className="description has-medium-font-size mt--20" style={{ maxWidth: 720, margin: "0 auto" }}>
+                Every mobile app is scoped individually, platform, feature set, and
+                integrations all move the price. Tell us what you&apos;re building and
+                we&apos;ll give you a clear, itemized quote after a free consultation,
+                no generic package that doesn&apos;t fit your app.
+              </p>
+            </div>
+          </ScrollRevealSection>
+        </div>
+      </div>
 
       {/* ══════════════ FAQ ══════════════ */}
       <div className="rbt-testimonial-area bg-color-white rbt-section-gap overflow-hidden" id="testimonial">

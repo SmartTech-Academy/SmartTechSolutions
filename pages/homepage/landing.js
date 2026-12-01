@@ -14,7 +14,7 @@ const Home = ({ newsPosts, blogPosts }) => {
   return (
     <>
       <PageHead
-        title="SmartTech Solutions | Web, Mobile, AI & Blockchain Development Studio"
+        title="SmartTech Solutions Lagos | ERP, MVP, Web and Mobile App Development"
         description="SmartTech Solutions builds web platforms, mobile apps, AI systems, blockchain products, and games for ambitious teams, 200+ projects delivered, 410+ satisfied clients."
         image="/app_images/banner/smarttech_hero_bg.webp"
         path="/"

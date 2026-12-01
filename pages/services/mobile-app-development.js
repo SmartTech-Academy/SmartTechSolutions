@@ -25,8 +25,8 @@ const MobileAppDevelopment = () => {
         <>
 
             <PageHead
-                title="Mobile App Development Services | SmartTech Solutions"
-                description="SmartTech Solutions crafts tailor-made Android and iOS apps that solve real-world problems, drive revenue, and keep millions of users coming back."
+                title="Mobile App Development Company in Lagos, Nigeria | SmartTech Solutions"
+                description="Mobile app development company in Lagos, Nigeria. SmartTech Solutions builds Android and iOS apps that solve real problems and drive revenue."
                 image="/app_images/services/service_images/smarttech_mobile_app_development.png"
                 path="/services/mobile-app-development"
             />

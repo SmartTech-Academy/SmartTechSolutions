@@ -16,7 +16,8 @@ const PageHead = ({
   noIndex = false,
 }) => {
   const router = useRouter();
-  const canonicalPath = path ?? router.asPath.split("?")[0].split("#")[0];
+  const rawPath = path ?? router.asPath.split("?")[0].split("#")[0];
+  const canonicalPath = rawPath.toLowerCase();
   const canonicalUrl = `${CONFIG.SITE_URL}${canonicalPath === "/" ? "" : canonicalPath}`;
   const absoluteImage = image.startsWith("http") ? image : `${CONFIG.SITE_URL}${image}`;
   const toJsonLd = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
@@ -38,7 +39,7 @@ const PageHead = ({
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: CONFIG.PHONE_1,
+        telephone: CONFIG.PHONE_1.replace(/[^+\d]/g, ""),
         contactType: "customer service",
         email: CONFIG.EMAIL_1,
         areaServed: "Worldwide",

@@ -213,10 +213,10 @@ export const SERVICE_PAGES = {
 
   "mvp-development": {
     accent: "13 148 136",
-    titleAccent: "Professional MVP",
-    titleRest: "Development Services",
+    titleAccent: "MVP Development Company",
+    titleRest: "in Nigeria",
     heroDesc:
-      "At SmartTech, we expertly transform your bold ideas into robust, market-ready digital solutions by leveraging our time-tested MVP development services, enabling you to refine your vision, rapidly gather user feedback, minimize risks, and secure a competitive edge in a fast-paced market.",
+      "SmartTech Solutions is an MVP development company in Nigeria that transforms bold ideas into robust, market-ready digital solutions, refining your vision, gathering real user feedback fast, and securing a competitive edge, with MVP packages from USD 4,000.",
     heroMode: "collage",
     tileShape: "browser",
     heroLayout: 4,

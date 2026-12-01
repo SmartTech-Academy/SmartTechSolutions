@@ -713,6 +713,10 @@ const MfmEbookProject = () => {
                   <div className="content">
                     <span className="subtitle bg-primary-opacity mb--20">BUILD WITH SMARTTECH</span>
                     <h2 className="title">Let&apos;s bring your<br /> vision to life.</h2>
+                    <p className="description">
+                      Building something similar? See our{" "}
+                      <Link href={ROUTE.mobile_dev_service}>mobile app development</Link> services.
+                    </p>
                     <div className="rbt-button-group justify-content-center">
                       <Link className="rbt-btn btn-gradient" href={ROUTE.appointment}>Hire Us</Link>
                       <Link className="rbt-btn btn-border" href={ROUTE.project}>Explore our Projects</Link>

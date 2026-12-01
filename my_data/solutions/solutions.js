@@ -154,13 +154,13 @@ export const SOLUTIONS = [
       url: "https://www.odoo.com/partners/tekgenio-11262147",
     },
     heroImage: "/app_images/solutions/odoo.webp",
-    eyebrow: "Odoo ERP Implementation in Nigeria",
+    eyebrow: "Odoo Implementation in Lagos, Nigeria",
     metaDescription: "Odoo ERP for Nigerian businesses, delivered by SmartTech Solutions with Tekgenio, an Odoo Silver Partner. Free consultation in Lagos.",
     heroTitle: "Odoo ERP implementation in Nigeria, delivered with Tekgenio, an Odoo Silver Partner",
     heroDesc:
-      "SmartTech Solutions implements and customizes Odoo, the open-source, modular ERP that lets you start with what you need today and add modules as your business grows, delivered together with our associate company Tekgenio, an official Odoo Silver Partner.",
+      "Looking for an Odoo partner in Nigeria? SmartTech Solutions runs Odoo implementation in Lagos together with Tekgenio, an official Odoo Silver Partner, delivering ERP software for SMEs in Nigeria that starts with what you need today and grows one module at a time.",
     about:
-      "Odoo is an open-source suite of business applications covering CRM, accounting, inventory, manufacturing, HR, and ecommerce, all natively integrated, so businesses can adopt exactly the modules they need without paying for what they don't.",
+      "Odoo is an open-source suite of business applications covering CRM, accounting, inventory, manufacturing, HR, and ecommerce, all natively integrated, so Nigerian SMEs can adopt exactly the ERP modules they need without paying for what they don't.",
     stats: [
       { value: "40+", label: "Natively integrated apps" },
       { value: "Modular", label: "Adopt only what you need" },
@@ -187,6 +187,7 @@ export const SOLUTIONS = [
       { q: "Can you build custom modules if Odoo doesn't cover our exact process?", a: "Yes, we build custom Odoo modules in Python when the standard apps don't fully match your workflow." },
       { q: "Is Odoo a good fit for a manufacturing business?", a: "Yes, Odoo's Manufacturing app handles bill-of-materials, work orders, and production planning, and we've implemented it for production-focused businesses." },
       { q: "Can you migrate us off our current accounting software into Odoo?", a: "Yes, structured, validated data migration from your existing system is a standard part of every Odoo implementation we run." },
+      { q: "Do you handle Odoo implementation in Lagos?", a: "Yes, we're based in Lagos and run Odoo implementation on-site for businesses across Nigeria, from discovery workshops through go-live and training, backed by Tekgenio's certified Odoo expertise." },
       { q: "How much does an Odoo implementation cost?", a: "Odoo projects with SmartTech Solutions and Tekgenio start from USD 4,000, scoped precisely once we understand which modules you need and how much data migration is involved." },
       { q: "How long does an Odoo implementation take?", a: "A focused rollout covering one or two modules typically runs 6 to 10 weeks, a multi-module implementation with data migration can take longer, we scope this precisely during discovery." },
     ],
@@ -200,11 +201,11 @@ export const SOLUTIONS = [
     accent: "0,164,111",
     isPartner: false,
     heroImage: "/app_images/solutions/dynamics365.webp",
-    eyebrow: "Microsoft Dynamics 365 Implementation Specialists",
-    metaDescription: "Microsoft Dynamics 365 Business Central ERP, implemented by SmartTech Solutions with native Excel, Outlook, and Power BI integration.",
-    heroTitle: "ERP that lives inside the Microsoft tools your team already uses",
+    eyebrow: "Business Central Implementation in Lagos",
+    metaDescription: "Microsoft Dynamics 365 Business Central implementation in Nigeria by SmartTech Solutions, with native Excel, Outlook, and Power BI.",
+    heroTitle: "Microsoft Dynamics 365 Business Central implementation in Nigeria",
     heroDesc:
-      "SmartTech Solutions implements Microsoft Dynamics 365 Business Central, cloud ERP for small and midsize businesses, deeply integrated with Excel, Outlook, and the Power Platform.",
+      "SmartTech Solutions implements Microsoft Dynamics 365 Business Central in Lagos and across Nigeria, cloud ERP for small and midsize businesses, deeply integrated with Excel, Outlook, and the Power Platform.",
     about:
       "Dynamics 365 Business Central is Microsoft's cloud ERP for small and midsize businesses, covering finance, sales, service, and operations, with native integration into Excel, Outlook, Teams, and Power BI.",
     stats: [
@@ -232,6 +233,7 @@ export const SOLUTIONS = [
       { q: "Does Business Central really integrate with Excel and Outlook?", a: "Yes, natively. You can edit data directly in Excel and sync it back, and Outlook integration surfaces customer and sales data right inside your inbox." },
       { q: "Can you connect Business Central to Power BI for reporting?", a: "Yes, we build Power BI dashboards directly on your Business Central data, alongside Power Automate workflows where useful." },
       { q: "Do you build custom extensions if we need something Business Central doesn't do out of the box?", a: "Yes, we build custom AL-language extensions for functionality that falls outside standard configuration." },
+      { q: "Do you implement Business Central for companies in Lagos?", a: "Yes, we're a Lagos-based team and run Dynamics 365 Business Central implementations on-site for businesses across Nigeria, from discovery through go-live and staff training." },
       { q: "How much does a Dynamics 365 Business Central implementation cost?", a: "ERP projects with SmartTech Solutions start from USD 4,000, scoped precisely once we understand which modules and integrations you need." },
       { q: "How long does a Dynamics 365 Business Central implementation take?", a: "A focused financials and sales rollout typically runs 6 to 10 weeks, a multi-module implementation with data migration can take longer, we scope this precisely during discovery." },
     ],

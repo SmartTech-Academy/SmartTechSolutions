@@ -364,7 +364,7 @@ const CareersPage = () => {
             {OPEN_ROLES.map((role) => (
               <a
                 key={role.title}
-                href={`mailto:careers@smarttechacademy.org?subject=${encodeURIComponent(`Application: ${role.title}`)}`}
+                href={`mailto:careers@smarttech.ng?subject=${encodeURIComponent(`Application: ${role.title}`)}`}
                 className="career-role-row"
                 aria-disabled={!ROLES_APPLY_ENABLED}
                 tabIndex={ROLES_APPLY_ENABLED ? undefined : -1}
@@ -386,7 +386,7 @@ const CareersPage = () => {
           <ScrollRevealSection className="career-roles__note">
             <p>
               Don&apos;t see your role above? Send us your CV and portfolio at{" "}
-              <a href="mailto:careers@smarttechacademy.org">careers@smarttech.ng</a>, we keep
+              <a href="mailto:careers@smarttech.ng">careers@smarttech.ng</a>, we keep
               every application on file and reach out when a fit comes up.
             </p>
           </ScrollRevealSection>

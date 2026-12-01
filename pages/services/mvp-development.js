@@ -26,8 +26,8 @@ const MVPDevelopment = ({ blogPosts }) => {
         <>
 
             <PageHead
-                title="MVP Development Services | SmartTech Solutions"
-                description="SmartTech Solutions builds market-ready MVPs that validate your idea and gather real user feedback fast, without cutting corners."
+                title="MVP Development Company in Nigeria | SmartTech Solutions"
+                description="MVP development company in Nigeria. SmartTech Solutions builds market-ready MVPs fast, packages from USD 4,000. See MVP development cost."
                 image="/app_images/services/service_images/smarttech_mvp_development.png"
                 path="/services/mvp-development"
             />
