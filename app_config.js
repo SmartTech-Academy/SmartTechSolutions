@@ -20,10 +20,7 @@ export const CONFIG = {
     PHONE_2: "+234 802 326 6696",
     EMAIL_1: "hello@smarttech.ng",
     ADDRESS: "No 9 Church Street, Shomolu, Lagos, Nigeria",
-    // TODO (team): supply the WhatsApp Business number to activate the floating WhatsApp
-    // button and "Chat on WhatsApp" CTAs. Deliberately left null, not guessed, until the
-    // team confirms it; every WhatsApp entry point checks this and stays hidden while it's null.
-    WHATSAPP_NUMBER: null,
+    WHATSAPP_NUMBER: "+2348034436977",
   
     // IN-APP FRONTEND CONFIGURATION
     module3: "/dashboard/module3",
