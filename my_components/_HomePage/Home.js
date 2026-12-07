@@ -144,13 +144,14 @@ const HomePageContents = ({ newsPosts, blogPosts }) => {
 
               <HomepageServices services={homepageServices} />
 
-              <p className="rbt-homepage-services-links text-center mt--30">
-                <Link href={ROUTE.odoo_solution}>Odoo ERP implementation</Link>
-                <span aria-hidden="true"> &middot; </span>
-                <Link href={ROUTE.dynamics_365_bc_solution}>Dynamics 365 Business Central implementation</Link>
-                <span aria-hidden="true"> &middot; </span>
-                <Link href={ROUTE.mvp_development_service}>MVP development</Link>
-              </p>
+              <div className="rbt-homepage-services-links">
+                <span className="rbt-homepage-services-links__label">Jump straight to</span>
+                <div className="rbt-homepage-services-links__row">
+                  <Link href={ROUTE.odoo_solution}>Odoo ERP implementation</Link>
+                  <Link href={ROUTE.dynamics_365_bc_solution}>Dynamics 365 Business Central implementation</Link>
+                  <Link href={ROUTE.mvp_development_service}>MVP development</Link>
+                </div>
+              </div>
 
               <div className="row">
                 <div className="col-lg-12">
@@ -312,7 +313,7 @@ const HomePageContents = ({ newsPosts, blogPosts }) => {
 
         <div className="rbt-section-gap">
           <div className="container">
-            <EnquiryForm source="homepage" />
+            <EnquiryForm source="homepage" variant="split" />
           </div>
         </div>
 

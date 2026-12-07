@@ -17,6 +17,10 @@ const nextConfig = {
         protocol: "https",
         hostname: "secure.gravatar.com",
       },
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
     ],
   },
   // No redirects() entries for the lowercased service URLs: Next.js's redirects()

@@ -1,15 +1,39 @@
 import { useRef, useState } from "react";
+import Image from "next/image";
 
 import { postToBackend, getFormRenderedAt } from "@/helper/api";
 import Honeypot from "@/my_components/_Global/Honeypot";
 import FormAlert from "@/my_components/_Global/FormAlert";
 import AltchaWidget from "@/my_components/_Global/AltchaWidget";
 
+// Same list as the Service dropdown on /book-appointment
+// (my_components/_BookAppointment/BookAppointment.js SERVICE_OPTIONS), kept
+// in sync by hand since the two forms post to different backend shapes, but
+// reordered so ERP, MVP, web and mobile (management's top 3 priorities) lead
+// instead of sitting mid-list.
 const NEED_OPTIONS = [
-  "ERP (Odoo or Dynamics 365)",
-  "MVP",
-  "Web or mobile app",
-  "Other",
+  "ERP / CRM Solution Implementation",
+  "MVP Development",
+  "Web Application Development",
+  "Mobile Application Development",
+  "AI Development and Automations",
+  "Blockchain Development",
+  "Product Design (UI/UX)",
+  "Game Development",
+  "Cybersecurity Services",
+  "Audit & Consultancy",
+  "Support & Maintenance",
+  "Something else",
+];
+
+// Photo by Creatopy on Unsplash (free Unsplash License):
+// https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-E3LsanLgkLM
+const MEDIA_IMAGE = "https://images.unsplash.com/photo-1702047149248-a6049168d2a8?q=85&w=1600&auto=format&fit=crop";
+
+const MEDIA_POINTS = [
+  "Reviewed by a senior engineer, not a sales rep",
+  "A clear, itemized quote, no generic packages",
+  "We reply within one business day",
 ];
 
 const INITIAL_FORM_STATE = { name: "", phone: "", company: "", need: "" };
@@ -19,8 +43,11 @@ const INITIAL_FORM_STATE = { name: "", phone: "", company: "", need: "" };
  * you need?) embedded on the homepage and every /solutions and /services
  * page, a much lower-commitment alternative to the full contact form.
  * `source` identifies which page it was submitted from in the admin email.
+ * `variant="split"` (homepage only) adds the photo side panel; every other
+ * placement uses the plain card so mid-page sections don't balloon with a
+ * full photo panel of their own.
  */
-const EnquiryForm = ({ source }) => {
+const EnquiryForm = ({ source, variant = "card" }) => {
   const [formData, setFormData] = useState(INITIAL_FORM_STATE);
   const [honeypot, setHoneypot] = useState("");
   const [submitState, setSubmitState] = useState({ status: null, message: "" });
@@ -78,82 +105,73 @@ const EnquiryForm = ({ source }) => {
 
   const showCaptcha = Boolean(formData.need);
 
-  return (
-    <div className="rbt-enquiry-form">
-      <div className="rbt-enquiry-form__head">
-        <span className="rbt-enquiry-form__badge">Quick enquiry</span>
-        <h4 className="title">Tell us what you need, we&apos;ll reach out fast</h4>
-      </div>
+  const formPanel = (
+    <div className="rbt-enquiry-md__panel">
+      <span className="rbt-enquiry-md__badge">Quick enquiry</span>
+      <h3 className="rbt-enquiry-md__title">Tell us what you need, we&apos;ll reach out fast</h3>
 
-      <form className="rainbow-dynamic-form" onSubmit={handleSubmit} noValidate>
+      <form className="rbt-enquiry-md__form" onSubmit={handleSubmit} noValidate>
         <Honeypot value={honeypot} onChange={(event) => setHoneypot(event.target.value)} />
 
-        <div className="row g-4">
-          <div className="col-md-6">
-            <div className="form-group form-group-premium">
-              <label htmlFor={`enquiry-name-${source}`} className="form-label-premium">Name <span className="rbt-required">*</span></label>
-              <input
-                name="name"
-                id={`enquiry-name-${source}`}
-                type="text"
-                placeholder="Your full name"
-                required
-                value={formData.name}
-                onChange={handleChange}
-              />
-            </div>
+        <div className="rbt-md-field">
+          <input
+            name="name"
+            id={`enquiry-name-${source}`}
+            type="text"
+            placeholder=" "
+            required
+            value={formData.name}
+            onChange={handleChange}
+          />
+          <label htmlFor={`enquiry-name-${source}`}>Name <span className="rbt-required">*</span></label>
+        </div>
+
+        <div className="rbt-enquiry-md__row">
+          <div className="rbt-md-field">
+            <input
+              name="phone"
+              id={`enquiry-phone-${source}`}
+              type="tel"
+              placeholder=" "
+              required
+              value={formData.phone}
+              onChange={handleChange}
+            />
+            <label htmlFor={`enquiry-phone-${source}`}>Phone or WhatsApp <span className="rbt-required">*</span></label>
           </div>
 
-          <div className="col-md-6">
-            <div className="form-group form-group-premium">
-              <label htmlFor={`enquiry-phone-${source}`} className="form-label-premium">Phone or WhatsApp <span className="rbt-required">*</span></label>
-              <input
-                name="phone"
-                id={`enquiry-phone-${source}`}
-                type="tel"
-                placeholder="2348030000000"
-                required
-                value={formData.phone}
-                onChange={handleChange}
-              />
-            </div>
-          </div>
-
-          <div className="col-md-6">
-            <div className="form-group form-group-premium">
-              <label htmlFor={`enquiry-company-${source}`} className="form-label-premium">Company</label>
-              <input
-                name="company"
-                id={`enquiry-company-${source}`}
-                type="text"
-                placeholder="Your company (optional)"
-                value={formData.company}
-                onChange={handleChange}
-              />
-            </div>
-          </div>
-
-          <div className="col-md-6">
-            <div className="form-group form-group-premium">
-              <label htmlFor={`enquiry-need-${source}`} className="form-label-premium">What do you need? <span className="rbt-required">*</span></label>
-              <select
-                name="need"
-                id={`enquiry-need-${source}`}
-                required
-                value={formData.need}
-                onChange={handleChange}
-              >
-                <option value="" disabled>Select one</option>
-                {NEED_OPTIONS.map((option) => (
-                  <option value={option} key={option}>{option}</option>
-                ))}
-              </select>
-            </div>
+          <div className="rbt-md-field">
+            <input
+              name="company"
+              id={`enquiry-company-${source}`}
+              type="text"
+              placeholder=" "
+              value={formData.company}
+              onChange={handleChange}
+            />
+            <label htmlFor={`enquiry-company-${source}`}>Company</label>
           </div>
         </div>
 
+        <div className="rbt-md-field rbt-md-field--select">
+          <select
+            name="need"
+            id={`enquiry-need-${source}`}
+            required
+            value={formData.need}
+            onChange={handleChange}
+          >
+            <option value="" disabled></option>
+            {NEED_OPTIONS.map((option) => (
+              <option value={option} key={option}>{option}</option>
+            ))}
+          </select>
+          <label htmlFor={`enquiry-need-${source}`}>What do you need? <span className="rbt-required">*</span></label>
+          <i className="feather-chevron-down rbt-md-field__chevron" aria-hidden="true"></i>
+        </div>
+
         {showCaptcha && (
-          <div className="d-flex justify-content-start mt--20">
+          <div className="rbt-enquiry-md__captcha">
             <AltchaWidget
               key={captchaKey}
               onVerified={(payload) => setAltchaPayload(payload)}
@@ -162,23 +180,49 @@ const EnquiryForm = ({ source }) => {
           </div>
         )}
 
-        <div className="form-submit-group mt--20">
+        <div className="rbt-enquiry-md__submit">
           <button
             type="submit"
-            className="rbt-btn btn-md btn-gradient hover-icon-reverse"
+            className="rbt-md-button"
             disabled={submitState.status === "submitting" || !showCaptcha || !altchaPayload}
           >
-            <span className="icon-reverse-wrapper">
-              <span className="btn-text">
-                {submitState.status === "submitting" ? "Sending..." : "Send Enquiry"}
-              </span>
-              <span className="btn-icon"><i className="feather-arrow-right"></i></span>
-              <span className="btn-icon"><i className="feather-arrow-right"></i></span>
-            </span>
+            {submitState.status === "submitting" ? "Sending..." : "Send Enquiry"}
+            <i className="feather-arrow-right" aria-hidden="true"></i>
           </button>
           <FormAlert status={submitState.status} message={submitState.message} />
         </div>
       </form>
+    </div>
+  );
+
+  if (variant !== "split") {
+    return <div className="rbt-enquiry-md rbt-enquiry-md--card">{formPanel}</div>;
+  }
+
+  return (
+    <div className="rbt-enquiry-md rbt-enquiry-md--split">
+      <div className="rbt-enquiry-md__media">
+        <Image
+          src={MEDIA_IMAGE}
+          alt="SmartTech Solutions team reviewing a project together"
+          fill
+          sizes="(max-width: 991px) 100vw, 50vw"
+          quality={90}
+          className="rbt-enquiry-md__media-img"
+        />
+        <span className="rbt-enquiry-md__media-overlay" aria-hidden="true" />
+        <div className="rbt-enquiry-md__media-content">
+          <span className="rbt-enquiry-md__media-eyebrow">Let&apos;s build something great</span>
+          <ul className="rbt-enquiry-md__media-points">
+            {MEDIA_POINTS.map((point) => (
+              <li key={point}>
+                <i className="feather-check-circle" aria-hidden="true"></i> {point}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      {formPanel}
     </div>
   );
 };
