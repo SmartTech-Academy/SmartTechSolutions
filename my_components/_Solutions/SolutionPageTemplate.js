@@ -51,14 +51,9 @@ const SolutionPageTemplate = ({ solution }) => {
                 <p className="sol-hero-v2__desc">{solution.heroDesc}</p>
 
                 {solution.deliveryPartner ? (
-                  <a
-                    className="sol-hero-v2__partner-badge"
-                    href={solution.deliveryPartner.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i className="feather-award"></i> {solution.name} {solution.deliveryPartner.tier} Partner via {solution.deliveryPartner.name}
-                  </a>
+                  <span className="sol-hero-v2__partner-badge">
+                    <i className="feather-award"></i> Delivered by an official {solution.name} {solution.deliveryPartner.tier} Partner
+                  </span>
                 ) : null}
 
                 <div className="rbt-button-group">
@@ -112,16 +107,16 @@ const SolutionPageTemplate = ({ solution }) => {
         </div>
       </section>
 
-      {/* ══════════════ DELIVERY PARTNER, e.g. Odoo + Tekgenio ══════════════ */}
+      {/* ══════════════ DELIVERY PARTNER, e.g. Odoo Silver Partner ══════════════ */}
       {solution.deliveryPartner ? (
         <section className="sol-section sol-delivery-partner bg-color-extra2">
           <div className="container">
             <ScrollRevealSection className="sol-section__head">
               <span className="subtitle bg-primary-opacity">How we deliver {solution.name}</span>
-              <h2 className="title">SmartTech Solutions + {solution.deliveryPartner.name}</h2>
+              <h2 className="title">SmartTech Solutions + an official {solution.name} {solution.deliveryPartner.tier} Partner</h2>
               <p className="description has-medium-font-size mt--10">
-                We execute our {solution.name} projects through our associate company,{" "}
-                <strong>{solution.deliveryPartner.name}, an official {solution.name} {solution.deliveryPartner.tier} Partner</strong>.
+                We execute our {solution.name} projects through our proxy,{" "}
+                <strong>an official {solution.name} {solution.deliveryPartner.tier} Partner</strong>.
                 You get the best of both companies in one project, with one contract and one project manager.
               </p>
             </ScrollRevealSection>
@@ -129,7 +124,7 @@ const SolutionPageTemplate = ({ solution }) => {
             <div className="row g-5">
               <div className="col-lg-4">
                 <ScrollRevealSection className="sol-delivery-partner__card">
-                  <h4>From {solution.deliveryPartner.name}, the {solution.name} partner</h4>
+                  <h4>From our proxy, the {solution.name} {solution.deliveryPartner.tier} Partner</h4>
                   <ul className="rbt-list-style-1">
                     <li><i className="feather-check"></i> {solution.name}-certified consultants and {solution.name}&apos;s official implementation standards</li>
                     <li><i className="feather-check"></i> Official {solution.name} licensing and a clear upgrade path as new versions release</li>

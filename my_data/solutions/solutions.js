@@ -145,20 +145,18 @@ export const SOLUTIONS = [
     accent: "113,75,229",
     isPartner: false,
     // SmartTech Solutions is not itself a listed Odoo partner. Odoo projects are delivered
-    // jointly with our associate company Tekgenio, an official Odoo Silver Partner. Never
+    // through our proxy, an official Odoo Silver Partner. Do not name the proxy in copy. Never
     // let copy claim SmartTech Solutions holds certified Odoo partner status, and never say
-    // "Gold" (Tekgenio's tier is Silver).
+    // "Gold" (the proxy's tier is Silver).
     deliveryPartner: {
-      name: "Tekgenio",
       tier: "Silver",
-      url: "https://www.odoo.com/partners/tekgenio-11262147",
     },
     heroImage: "/app_images/solutions/odoo.webp",
     eyebrow: "Odoo Implementation in Lagos, Nigeria",
-    metaDescription: "Odoo ERP for Nigerian businesses, delivered by SmartTech Solutions with Tekgenio, an Odoo Silver Partner. Free consultation in Lagos.",
-    heroTitle: "Odoo ERP implementation in Nigeria, delivered with Tekgenio, an Odoo Silver Partner",
+    metaDescription: "Odoo ERP for Nigerian businesses, delivered by SmartTech Solutions through our proxy, an official Odoo Silver Partner. Free consultation in Lagos.",
+    heroTitle: "Odoo ERP implementation in Nigeria, delivered with an official Odoo Silver Partner",
     heroDesc:
-      "Looking for an Odoo partner in Nigeria? SmartTech Solutions runs Odoo implementation in Lagos together with Tekgenio, an official Odoo Silver Partner, delivering ERP software for SMEs in Nigeria that starts with what you need today and grows one module at a time.",
+      "Looking for an Odoo partner in Nigeria? SmartTech Solutions runs Odoo implementation in Lagos through our proxy, an official Odoo Silver Partner, delivering ERP software for SMEs in Nigeria that starts with what you need today and grows one module at a time.",
     about:
       "Odoo is an open-source suite of business applications covering CRM, accounting, inventory, manufacturing, HR, and ecommerce, all natively integrated, so Nigerian SMEs can adopt exactly the ERP modules they need without paying for what they don't.",
     stats: [
@@ -182,13 +180,13 @@ export const SOLUTIONS = [
       "Ongoing development as your processes and headcount grow",
     ],
     faqs: [
-      { q: "Are you an Odoo partner?", a: "We deliver Odoo through our associate company Tekgenio, an official Odoo Silver Partner. Tekgenio brings the certified Odoo expertise and licensing, SmartTech Solutions brings the Lagos team, custom development, and day-to-day support. You work with one project team and sign one contract." },
+      { q: "Are you an Odoo partner?", a: "We deliver Odoo projects through our proxy, an official Odoo Silver Partner. Our proxy brings the certified Odoo expertise and licensing, SmartTech Solutions brings the Lagos team, custom development, and day-to-day support. You work with one project team and sign one contract." },
       { q: "Do we have to implement all of Odoo's modules at once?", a: "No, Odoo's modular design means you can start with just accounting and inventory, for example, and add CRM, manufacturing, or HR modules later without disrupting what's already running." },
       { q: "Can you build custom modules if Odoo doesn't cover our exact process?", a: "Yes, we build custom Odoo modules in Python when the standard apps don't fully match your workflow." },
       { q: "Is Odoo a good fit for a manufacturing business?", a: "Yes, Odoo's Manufacturing app handles bill-of-materials, work orders, and production planning, and we've implemented it for production-focused businesses." },
       { q: "Can you migrate us off our current accounting software into Odoo?", a: "Yes, structured, validated data migration from your existing system is a standard part of every Odoo implementation we run." },
-      { q: "Do you handle Odoo implementation in Lagos?", a: "Yes, we're based in Lagos and run Odoo implementation on-site for businesses across Nigeria, from discovery workshops through go-live and training, backed by Tekgenio's certified Odoo expertise." },
-      { q: "How much does an Odoo implementation cost?", a: "Odoo projects with SmartTech Solutions and Tekgenio start from USD 4,000, scoped precisely once we understand which modules you need and how much data migration is involved." },
+      { q: "Do you handle Odoo implementation in Lagos?", a: "Yes, we're based in Lagos and run Odoo implementation on-site for businesses across Nigeria, from discovery workshops through go-live and training, backed by the certified expertise of our proxy, an official Odoo Silver Partner." },
+      { q: "How much does an Odoo implementation cost?", a: "Odoo projects with SmartTech Solutions start from USD 4,000, scoped precisely once we understand which modules you need and how much data migration is involved." },
       { q: "How long does an Odoo implementation take?", a: "A focused rollout covering one or two modules typically runs 6 to 10 weeks, a multi-module implementation with data migration can take longer, we scope this precisely during discovery." },
     ],
   },

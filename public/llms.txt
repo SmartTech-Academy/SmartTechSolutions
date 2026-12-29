@@ -8,9 +8,8 @@
 
 - **ERP & CRM implementation** (Odoo, Microsoft Dynamics 365 Business Central, NetSuite,
   SAP Business One, Zoho CRM): https://www.smarttech.ng/solutions
-  - Odoo projects are delivered together with our associate company **Tekgenio**, an
-    official **Odoo Silver Partner** (https://www.odoo.com/partners/tekgenio-11262147).
-    SmartTech Solutions is not itself a certified Odoo partner; Tekgenio holds that
+  - We deliver Odoo projects through our proxy, an official **Odoo Silver Partner**.
+    SmartTech Solutions is not itself a certified Odoo partner; our proxy holds that
     certification. We are a certified implementation partner for **Zoho CRM**.
   - Odoo and Dynamics 365 Business Central ERP projects start from USD 4,000.
 - **MVP development**: https://www.smarttech.ng/services/mvp-development
