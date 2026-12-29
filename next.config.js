@@ -30,6 +30,23 @@ const nextConfig = {
   // an infinite loop (this took the live pages down after the 1 Dec deploy).
   // middleware.js owns this redirect instead, with an explicit case-sensitive
   // `pathname !== pathname.toLowerCase()` check that can't match a lowercase path.
+  // Two December articles were published with a "-2" slug while social posts and
+  // internal links use the clean address. Temporary (307) on purpose, so the
+  // clean slugs can be reclaimed in WordPress later.
+  async redirects() {
+    return [
+      {
+        source: "/blog/post/app-development-cost-in-nigeria",
+        destination: "/blog/post/app-development-cost-in-nigeria-2",
+        permanent: false,
+      },
+      {
+        source: "/blog/post/mvp-development-for-startups",
+        destination: "/blog/post/mvp-development-for-startups-2",
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {

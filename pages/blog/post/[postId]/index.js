@@ -38,7 +38,10 @@ export async function getStaticProps({ params }) {
   const post = await getPostBySlug(params.postId);
 
   if (!post) {
-    return { notFound: true };
+    // Without `revalidate` a 404 is cached until the next deploy, so any link
+    // opened before its article was published (link previews, crawlers, checks)
+    // stayed dead after publishing. Re-check WordPress every 60 seconds.
+    return { notFound: true, revalidate: 60 };
   }
 
   let relatedPosts = [];
