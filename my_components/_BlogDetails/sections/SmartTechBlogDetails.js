@@ -20,7 +20,7 @@ const SmartTechBlogDetails = ({ post }) => {
   return (
     <div className="content">
       {post.image ? (
-        <div className="post-thumbnail mb--30 position-relative wp-block-image alignwide">
+        <div className="post-thumbnail rbt-blog-featured-img mb--30 position-relative wp-block-image alignwide">
           <figure>
             <Image src={post.image} width={1085} height={645} priority alt={post.imageAlt || post.title} style={{ width: "100%", height: "auto" }} />
           </figure>

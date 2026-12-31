@@ -35,7 +35,6 @@ const BlogBreadCrumb = ({ post }) => {
             )}
           </ul>
           {post && <h1 className="title">{post.title}</h1>}
-          {post && <p>{post.excerpt}</p>}
         </div>
       </div>
     </>

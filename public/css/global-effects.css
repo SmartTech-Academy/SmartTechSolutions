@@ -1651,3 +1651,17 @@ img:not([data-gil-loading]) {
 .active-dark-mode .rbt-homepage-services-links__row a {
   background: var(--color-darker);
 }
+
+/* Blog post featured image: rounds and shadows the image so it reads as
+   a deliberate, polished hero continuing the title card above it, instead
+   of a plain, hard-edged rectangle dropped onto the white page. */
+.rbt-blog-featured-img figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px -12px rgba(23, 32, 51, 0.18);
+}
+
+.rbt-blog-featured-img img {
+  display: block;
+}
